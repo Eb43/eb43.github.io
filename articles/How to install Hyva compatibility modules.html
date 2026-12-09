@@ -1,0 +1,1317 @@
+<!DOCTYPE html><html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="origin-trial" content="Az520Inasey3TAyqLyojQa8MnmCALSEU29yQFW8dePZ7xQTvSt73pHazLFTK5f7SyLUJSo2uKLesEtEa9aUYcgMAAACPeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZS5jb206NDQzIiwiZmVhdHVyZSI6IkRpc2FibGVUaGlyZFBhcnR5U3RvcmFnZVBhcnRpdGlvbmluZyIsImV4cGlyeSI6MTcyNTQwNzk5OSwiaXNTdWJkb21haW4iOnRydWUsImlzVGhpcmRQYXJ0eSI6dHJ1ZX0=">
+    
+<meta name="title" content="How to install Hyva compatibility modules">
+<meta name="description" content="﻿Hyvä Theme is a popular frontend solution for Magento 2, designed to enhance the performance and user experience of Magento stores. It relies on ...">
+<meta name="robots" content="INDEX,FOLLOW">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to install Hyva compatibility modules</title>
+<link rel="stylesheet" type="text/css" media="all" href="https://cdn.mirasvit.com/static/version1707493099/frontend/Mirasvit/hyva2024/en_US/css/styles.css">
+<link rel="canonical" href="https://mirasvit.com/knowledge-base/hyva-compatibility-modules-install.html">
+<link rel="icon" type="image/x-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2hpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMy1jMDExIDY2LjE0NTY2MSwgMjAxMi8wMi8wNi0xNDo1NjoyNyAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDoxMDA3NzBBMEE1MjA2ODExODIyQUU2RTMxNEMwREUxMCIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDoyNUNCQjRDRUNBMkIxMUU0OTY0QUE5RDFENjQ3NTAzQiIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDoyNUNCQjRDRENBMkIxMUU0OTY0QUE5RDFENjQ3NTAzQiIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M2IChNYWNpbnRvc2gpIj4gPHhtcE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6MTAwNzcwQTBBNTIwNjgxMTgyMkFFNkUzMTRDMERFMTAiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6MTAwNzcwQTBBNTIwNjgxMTgyMkFFNkUzMTRDMERFMTAiLz4gPC9yZGY6RGVzY3Jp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">
+<link rel="shortcut icon" type="image/x-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2hpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMy1jMDExIDY2LjE0NTY2MSwgMjAxMi8wMi8wNi0xNDo1NjoyNyAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDoxMDA3NzBBMEE1MjA2ODExODIyQUU2RTMxNEMwREUxMCIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDoyNUNCQjRDRUNBMkIxMUU0OTY0QUE5RDFENjQ3NTAzQiIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDoyNUNCQjRDRENBMkIxMUU0OTY0QUE5RDFENjQ3NTAzQiIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M2IChNYWNpbnRvc2gpIj4gPHhtcE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6MTAwNzcwQTBBNTIwNjgxMTgyMkFFNkUzMTRDMERFMTAiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6MTAwNzcwQTBBNTIwNjgxMTgyMkFFNkUzMTRDMERFMTAiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz7I+GovAAAGPUlEQVR42uRba2xURRS+u1srFLUJJqhoIhgwilGDsfiIGo3IQ0GkTUwgMZEaY4yhaisYDSrG+EO2jdga/vjWRA2xUsXGlKrB4CNaFR+BIPpDjEIlsWaRCtbC9Rz6jRnHmbt39s7s3sWTfNnund298313zmPOvc2EYRgksdGWmiRfzxJC4IjVdI4G5bRsUBnLEB4k/E74DX9XxLIVIv844WFCHaEef1/1fxCAya8l3KkZu+BoF0CQb9GMcQz4qBIC1KSAPNsKwsdRQdVXcMymgPxKQof0nmPCQsI5R4MLxCGfl943ELYT3iR8Q1hVzQKUQr6fMFn6PmeHk6tRgFLJ12vmN67aBHBFnu0Dwg/VlAVckt9KWFSs5E6aHbIpJj+bMCRdqNsJT8qipM0FWjyRryVsIKwj3EHoISxPowC3eiLfTVigfO62NAqwr0zk2QrO/NamHzDhlpeMY4UJy65EAXM84TCTrx9+rkMan0UvmxyQ/4swj377vVStAJrQZno5k7CYMMMj+SWuyCdJg/cQlhGGCQ8Q+iDCIIKUvDIaXJLHuLC5hEd4cRJegLuFvgW4UfFrXvZLlYkJ8jUQxAf5U5AdxuP9Y4TT0GsIfbrA5cp7nvjLhCbNZ6dJtb1L8myzJPLCOD0+gZrEmwA7NMdMIvykyQ5HyJO7JCEv5nFYc9xKBG0WiIr2cBte1tdpxkZUdyA3mE8vzxJOgrs0C/I0FifgdUfMpVXpJcjWFccd4ggwCT78nXLFX7cQga/GeCLzh3TMlvxxhCmEnTiHHJDzBn6dhLuiRCjmAg8RduOk7xAmSiQbCb1x3IGIhAr5HL2st4z2u9Ak4aV/oTTWjpaaqTxfG+UOUQKcS1hNyOH91UlEUGyxYVOjI5+BC4nzTsU8GlyIECWALnrPdCTCZIuANw4pL1D6hv0aEVbaihAlwCeEvZ5E6Ff8OCraH0AhFcQQIW8rQqau+cWoGGC7ebEJjLx3aMNYF0ppk52Iecw0bIyuIQxIx9gd1sQJjLIAV+AEWwhfKAXHJk8iiCApf256MNYW34lVFfoUQbjAvYT3sUQGkF+FfUqYY9iCluIOl0RcaR77Crl9I8SsxdivILnVkTvcL2IA+8R9SlzoQH71IUKb3M9TenptSnl7A+E1TyLwCslEBcG8JxEyRfqKqi2E2/gQ4Z8HFPIeRdgofeZPuXTlTi+DYwHiQTsygmoLHIiwQqkIefcYiiCYwQZiecRyaS8xO+RAYBpWxA41CCqNFU6ZrxCO0fz2W0ipIyUGxosJFxG24WL9Kwv4FMHUQrsbV5zb3ZuljGAjwkSQiStCEFUHuBThbcK1hivdCIK1krucz6tDSomuRNiLVl1h+JmbipbCIbaQXTFjwgAU1sWEeZqGhY68yA5zlM91ozqMExOGsOJ0MWESln7szZArEfYQDirHmjTkhe3WHHMlwh7bnqAQITC4Q17agAgRZmOLOxWTaVaibhMKIR35N9Df07lLN7nFEoM7CBGEOwxJ8+Dd6yE0Tb8uZTssROiMuRI+I5xFOI9wuugUxyDfi0brIdOFIVHEShixWAk8l1ODsWcMSu4JhqiZo0RoVep9blrslyZfjHyjEsx6sQP8kTBfcYelRUTISce+JfxStCdYZDcoZwfTnV9uTM7gE2qWry15NZLvw1Xcr2QH02/yzdN1umiftCsctRKyWG6uybOdgF5/EHMlnG3b4rZpi5tEOIAS2TV5kRm+N2QHnQhbbAWwvTMkRPiZcDOBG52rlDTjinwBu8HRiOxwPb0+inrjeUR/rwIIEdYYmg0uyasl7HTEGm7VDUKUPhKhL0hgzu4O4waIL/K86vj5wR50iua6mnfG4f8LfB7oH3hOSl5342MArbpUPSR1bJnIs9W5mrRLAZ4qE3m2p11N2uVzgryN3oUydBsEGS2xcRFFvgvnSp0AAYJUj3LMNXmrByC8B8EYwZGLk8t8kU9TENTZFJ/k0xYEdXYw+O9THKkhXw4BBlGqyp2Z1JD3EQR1xv8T+CrhDMSDQlrIl0uAAGXsduVYa6XJe80CRbID3wT9MNDfCrMin/YsYLJLXZCvhiBosi/TQL6SArwbjD2Bxg0V7vutrgT5SsYAYTnUCSVPImkM+FuAAQAcabaaHwrxagAAAABJRU5ErkJggg==">
+<meta name="facebook-domain-verification" content="wfvc6qj3x9lew7u1wo4wt1cxgds96s">    
+
+
+</head>
+<body id="html-body" class="kbase variant-a kbase-article-view page-layout-2columns-right">
+<!-- Google Tag Manager (noscript) -->
+
+<!-- End Google Tag Manager (noscript) --><div class="page-wrapper"><header class="page-header"><a class="action skip sr-only contentarea" href="https://mirasvit.com/knowledge-base/hyva-compatibility-modules-install.html#contentarea">
+    <span>
+        Skip to Content    </span>
+</a>
+
+
+<div class="bg-white z-100 relative" x-data="initHeader()" @keydown.window.escape="searchOpen = false;" @private-content-loaded.window="getData(event.detail.data)">
+    <div class="bg-blue" style="height: 48px;">
+        <div class="container py-3">
+            <div class="flex items-center">
+                
+<nav class="gap-6 hidden lg:flex">
+    <a class="hover:underline text-white font-medium" href="https://mirasvit.com/about-us.html">
+        About us
+    </a>
+
+    <a class="hover:underline text-white font-medium" href="https://mirasvit.com/blog.html">
+        Blog
+    </a>
+
+    <a class="hover:underline text-white font-medium" href="https://mirasvit.com/partnership/form/">
+        Partnership
+    </a>
+
+    <a class="hover:underline text-white font-medium" href="https://mirasvit.com/support.html">
+        Support
+    </a>
+
+    <a class="hover:underline text-white font-medium" href="https://mirasvit.com/contact.html">
+        Contact us
+    </a>
+</nav>
+
+                <nav class="flex gap-4 flex-nowrap ml-auto">
+                    
+    <div class="relative inline-block ml-1 sm:ml-3">
+        <a href="https://mirasvit.com/customer/account/index/" id="customer-menu" class="relative gap-2 sm:ml-3 flex text-white font-semibold hover:underline fill-white" @click.prevent.stop="$dispatch('toggle-authentication', {url: 'https://mirasvit.com/customer/account/index/'});" aria-label="Log In">
+            <svg width="24" height="24" viewBox="0 0 24 24">
+                <path clip-rule="evenodd" d="M12 4C10.3431 4 9 5.34315 9 7C9 8.65686 10.3431 10 12 10C13.6569 10 15 8.65686 15 7C15 5.34315 13.6569 4 12 4ZM7 7C7 4.23858 9.23858 2 12 2C14.7614 2 17 4.23858 17 7C17 9.76142 14.7614 12 12 12C9.23858 12 7 9.76142 7 7ZM5.46447 15.4645C6.40215 14.5268 7.67392 14 9 14H15C16.3261 14 17.5979 14.5268 18.5355 15.4645C19.4732 16.4022 20 17.6739 20 19V21C20 21.5523 19.5523 22 19 22C18.4477 22 18 21.5523 18 21V19C18 18.2044 17.6839 17.4413 17.1213 16.8787C16.5587 16.3161 15.7956 16 15 16H9C8.20435 16 7.44129 16.3161 6.87868 16.8787C6.31607 17.4413 6 18.2044 6 19V21C6 21.5523 5.55228 22 5 22C4.44772 22 4 21.5523 4 21V19C4 17.6739 4.52678 16.4022 5.46447 15.4645Z"></path>
+            </svg>
+
+            <span class="hidden md:block">Log In</span>
+        </a>
+    </div>
+
+                    <a id="menu-cart-icon" @click.prevent.stop="$dispatch('toggle-cart',{});" class="relative gap-2 no-underline sm:ml-3 flex text-white font-semibold fill-white hover:underline" href="https://mirasvit.com/checkout/cart/index/" aria-label="My Cart">
+                        <svg width="24" height="24" viewBox="0 0 24 24">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M2 3C2 2.44772 2.44772 2 3 2H4.79641C5.26833 2 5.67602 2.32993 5.77443 2.79148L6.56752 6.51129H21C21.3031 6.51129 21.5899 6.64879 21.7797 6.88514C21.9695 7.12149 22.0419 7.43117 21.9764 7.72715L20.4948 14.4291L20.4946 14.4302C20.358 15.0521 20.0143 15.6096 19.519 16.0102C19.0233 16.4111 18.4057 16.6306 17.7681 16.6316L8.99197 16.6316C8.34479 16.6432 7.71398 16.4293 7.20687 16.0268C6.69661 15.6219 6.34368 15.0517 6.20768 14.4149L4.78949 7.76324C4.78224 7.73528 4.77616 7.70684 4.77132 7.67798L3.98714 4H3C2.44772 4 2 3.55228 2 3ZM6.99394 8.51129L8.16358 13.9972C8.20292 14.1811 8.30468 14.3448 8.4501 14.4602C8.59551 14.5756 8.77572 14.636 8.95969 14.6319L8.98204 14.6316H17.7657C17.9455 14.6311 18.1203 14.5692 18.2613 14.4551C18.4027 14.3408 18.5017 14.1808 18.5411 14.001L19.7548 8.51129H6.99394ZM6.44628 20.0977C6.44628 19.0514 7.2919 18.1955 8.34449 18.1955C9.39708 18.1955 10.2427 19.0514 10.2427 20.0977C10.2427 21.1441 9.39708 22 8.34449 22C7.2919 22 6.44628 21.1441 6.44628 20.0977ZM16.3265 20.0977C16.3265 19.0514 17.1721 18.1955 18.2247 18.1955C19.2773 18.1955 20.1229 19.0514 20.1229 20.0977C20.1229 21.1441 19.2773 22 18.2247 22C17.1721 22 16.3265 21.1441 16.3265 20.0977Z"></path>
+                        </svg>
+                        <span class="hidden md:block">Cart</span>
+
+                        <span x-text="cart.summary_count" class="absolute top-0 right-0 hidden justify-center items-center -mt-5 xl:-mr-5 -mr-3 text-xs font-semibold text-white transform h-5 w-5 translate-y-1/2 rounded-full bg-red" :class="{
+                        'hidden': !cart.summary_count,
+                        'flex': cart.summary_count }">0</span>
+                    </a>
+
+                                    </nav>
+            </div>
+        </div>
+    </div>
+
+    <div class="border-b border-black flex items-center" style="height: 67px">
+        <div class="container py-3">
+            <div class="flex items-center">
+                
+    <a class="ml-5 lg:ml-0" href="https://mirasvit.com/" title="Mirasvit Magento Extensions">
+        <img class="max-w-none" width="155px" height="24px" src="https://cdn.mirasvit.com/static/version1707493099/frontend/Mirasvit/hyva2024/en_US/images/logo.svg" alt="Mirasvit Magento Extensions">
+    </a>
+                <div x-data="initMenuMobile_65c64c20be112()" class="z-50 lg:hidden ml-auto">
+    <!-- mobile -->
+    <div @load.window="setActiveMenu($root)" class="" :class="{'h-screen overflow-x-hidden overflow-y-auto fixed top-0 left-0 w-full' : open}" @toggle-mobile-menu.window="open = !open" @keydown.window.escape="open=false">
+        <div class="flex items-baseline justify-between menu-icon bg-white">
+            <div class="flex justify-end w-full">
+                <a @click="$dispatch('toggle-mobile-menu')" class="flex items-center justify-center cursor-pointer text-gray" :class="{ 'ml-auto': open }">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24" class="hidden p-4" width="64" height="64" :class="{ 'hidden' : !open, 'block': open }" role="img"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 18 6M6 6l12 12"></path><title>x</title></svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24" class="my-1 block" width="24" height="24" :class="{ 'hidden' : open, 'block': !open }" role="img"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path><title>menu</title></svg>
+                </a>
+            </div>
+        </div>
+
+        <nav class="hidden w-full duration-150 ease-in-out transform border-t transition-display border bg-white" :class="{ 'hidden' : !open }">
+                    <div class="level-0">
+                <span class="flex items-center transition-transform duration-150 ease-in-out transform translate-x-0" :class="{
+                        '-translate-x-full' : mobilePanelActiveId,
+                        'translate-x-0' : !mobilePanelActiveId
+                    }">
+                    <a class="flex items-center w-full px-8 py-4 border-b cursor-pointer  border-container level-0 text-gray font-semibold" href="https://mirasvit.com/magento-extensions.html" title="Magento Extensions">
+                        Magento Extensions                    </a>
+                                        <a class="absolute right-0 flex w-8 h-8 mr-8 border rounded cursor-pointer  border-container" @click="mobilePanelActiveId =
+                          mobilePanelActiveId === 'category-node-3' ?
+                           0 : 'category-node-3'">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24" class="w-full h-full p-1" width="24" height="24" role="img"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"></path><title>chevron-right</title></svg>
+                    </a>
+                                    </span>
+                                    <div class="absolute top-0 right-0 z-10 w-full transition-transform duration-200 ease-in-out
+                            translate-x-full transform bg-white" :class="{
+                            'translate-x-full' : mobilePanelActiveId !== 'category-node-3',
+                            'translate-x-0' : mobilePanelActiveId === 'category-node-3',
+                        }">
+                        <a class="flex items-center px-8 py-4 border-b cursor-pointer bg-container border-container text-gray" @click="mobilePanelActiveId = 0">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24" width="24" height="24" role="img"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m15 19-7-7 7-7"></path><title>chevron-left</title></svg>
+                            <span class="ml-4">
+                                Magento Extensions                            </span>
+                        </a>
+                        <a href="https://mirasvit.com/magento-extensions.html" title="Magento Extensions" class="flex items-center w-full px-8 py-4 border-b cursor-pointer
+                             border-container text-gray">
+                            <span class="w-6"></span>
+                            <span class="ml-4">View All</span></a>
+                        
+                            <a href="https://mirasvit.com/magento-extensions/advanced-magento-search.html" title="Advanced Search" class="flex items-center w-full px-8 py-4 border-b cursor-pointer
+                                 border-container text-gray">
+                                <span class="w-6"></span>
+                                <span class="ml-4 text-base text-gray-700 lg:ml-0">
+                                    Advanced Search                                </span>
+                            </a>
+                        
+                            <a href="https://mirasvit.com/magento-extensions/magento-seo.html" title="SEO Enhancement" class="flex items-center w-full px-8 py-4 border-b cursor-pointer
+                                 border-container text-gray">
+                                <span class="w-6"></span>
+                                <span class="ml-4 text-base text-gray-700 lg:ml-0">
+                                    SEO Enhancement                                </span>
+                            </a>
+                        
+                            <a href="https://mirasvit.com/magento-extensions/performance-optimization.html" title="Performance Optimization" class="flex items-center w-full px-8 py-4 border-b cursor-pointer
+                                 border-container text-gray">
+                                <span class="w-6"></span>
+                                <span class="ml-4 text-base text-gray-700 lg:ml-0">
+                                    Performance Optimization                                </span>
+                            </a>
+                        
+                            <a href="https://mirasvit.com/magento-extensions/sales-motivation.html" title="Sales Motivation" class="flex items-center w-full px-8 py-4 border-b cursor-pointer
+                                 border-container text-gray">
+                                <span class="w-6"></span>
+                                <span class="ml-4 text-base text-gray-700 lg:ml-0">
+                                    Sales Motivation                                </span>
+                            </a>
+                        
+                            <a href="https://mirasvit.com/magento-extensions/magento-navigation.html" title="Improved Navigation" class="flex items-center w-full px-8 py-4 border-b cursor-pointer
+                                 border-container text-gray">
+                                <span class="w-6"></span>
+                                <span class="ml-4 text-base text-gray-700 lg:ml-0">
+                                    Improved Navigation                                </span>
+                            </a>
+                        
+                            <a href="https://mirasvit.com/magento-extensions/customer-care-and-support.html" title="Customer Care &amp; Support" class="flex items-center w-full px-8 py-4 border-b cursor-pointer
+                                 border-container text-gray">
+                                <span class="w-6"></span>
+                                <span class="ml-4 text-base text-gray-700 lg:ml-0">
+                                    Customer Care &amp; Support                                </span>
+                            </a>
+                                            </div>
+                            </div>
+                    <div class="level-0">
+                <span class="flex items-center transition-transform duration-150 ease-in-out transform translate-x-0" :class="{
+                        '-translate-x-full' : mobilePanelActiveId,
+                        'translate-x-0' : !mobilePanelActiveId
+                    }">
+                    <a class="flex items-center w-full px-8 py-4 border-b cursor-pointer  border-container level-0 text-gray font-semibold" href="https://mirasvit.com/magento-2-extensions.html" title="Magento 2 Extensions">
+                        Magento 2 Extensions                    </a>
+                                        <a class="absolute right-0 flex w-8 h-8 mr-8 border rounded cursor-pointer  border-container" @click="mobilePanelActiveId =
+                          mobilePanelActiveId === 'category-node-10' ?
+                           0 : 'category-node-10'">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24" class="w-full h-full p-1" width="24" height="24" role="img"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"></path><title>chevron-right</title></svg>
+                    </a>
+                                    </span>
+                                    <div class="absolute top-0 right-0 z-10 w-full transition-transform duration-200 ease-in-out
+                            translate-x-full transform bg-white" :class="{
+                            'translate-x-full' : mobilePanelActiveId !== 'category-node-10',
+                            'translate-x-0' : mobilePanelActiveId === 'category-node-10',
+                        }">
+                        <a class="flex items-center px-8 py-4 border-b cursor-pointer bg-container border-container text-gray" @click="mobilePanelActiveId = 0">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24" width="24" height="24" role="img"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m15 19-7-7 7-7"></path><title>chevron-left</title></svg>
+                            <span class="ml-4">
+                                Magento 2 Extensions                            </span>
+                        </a>
+                        <a href="https://mirasvit.com/magento-2-extensions.html" title="Magento 2 Extensions" class="flex items-center w-full px-8 py-4 border-b cursor-pointer
+                             border-container text-gray">
+                            <span class="w-6"></span>
+                            <span class="ml-4">View All</span></a>
+                        
+                            <a href="https://mirasvit.com/magento-2-navigation-extensions.html" title="Navigation &amp; Search" class="flex items-center w-full px-8 py-4 border-b cursor-pointer
+                                 border-container text-gray">
+                                <span class="w-6"></span>
+                                <span class="ml-4 text-base text-gray-700 lg:ml-0">
+                                    Navigation &amp; Search                                </span>
+                            </a>
+                        
+                            <a href="https://mirasvit.com/magento-2-seo-extensions.html" title="Higher Positions in Google" class="flex items-center w-full px-8 py-4 border-b cursor-pointer
+                                 border-container text-gray">
+                                <span class="w-6"></span>
+                                <span class="ml-4 text-base text-gray-700 lg:ml-0">
+                                    Higher Positions in Google                                </span>
+                            </a>
+                        
+                            <a href="https://mirasvit.com/magento-2-sales-boosters-extensions.html" title="Sales Boosters" class="flex items-center w-full px-8 py-4 border-b cursor-pointer
+                                 border-container text-gray">
+                                <span class="w-6"></span>
+                                <span class="ml-4 text-base text-gray-700 lg:ml-0">
+                                    Sales Boosters                                </span>
+                            </a>
+                        
+                            <a href="https://mirasvit.com/magento-2-speed-optimization-extensions.html" title="Site Speed Increase" class="flex items-center w-full px-8 py-4 border-b cursor-pointer
+                                 border-container text-gray">
+                                <span class="w-6"></span>
+                                <span class="ml-4 text-base text-gray-700 lg:ml-0">
+                                    Site Speed Increase                                </span>
+                            </a>
+                        
+                            <a href="https://mirasvit.com/magento-2-customer-support-extensions.html" title="Customer Care &amp; Support" class="flex items-center w-full px-8 py-4 border-b cursor-pointer
+                                 border-container text-gray">
+                                <span class="w-6"></span>
+                                <span class="ml-4 text-base text-gray-700 lg:ml-0">
+                                    Customer Care &amp; Support                                </span>
+                            </a>
+                        
+                            <a href="https://mirasvit.com/magento-2-user-experience-extensions.html" title="User Experience" class="flex items-center w-full px-8 py-4 border-b cursor-pointer
+                                 border-container text-gray">
+                                <span class="w-6"></span>
+                                <span class="ml-4 text-base text-gray-700 lg:ml-0">
+                                    User Experience                                </span>
+                            </a>
+                        
+                            <a href="https://mirasvit.com/magento-2-productivity-extensions.html" title="Productivity" class="flex items-center w-full px-8 py-4 border-b cursor-pointer
+                                 border-container text-gray">
+                                <span class="w-6"></span>
+                                <span class="ml-4 text-base text-gray-700 lg:ml-0">
+                                    Productivity                                </span>
+                            </a>
+                        
+                            <a href="https://mirasvit.com/magento-2-extensions/hyva-theme.html" title="Hyvä Theme" class="flex items-center w-full px-8 py-4 border-b cursor-pointer
+                                 border-container text-gray">
+                                <span class="w-6"></span>
+                                <span class="ml-4 text-base text-gray-700 lg:ml-0">
+                                    Hyvä Theme                                </span>
+                            </a>
+                        
+                            <a href="https://mirasvit.com/magento-2-extension-research.html" title="Ideas For New Products" class="flex items-center w-full px-8 py-4 border-b cursor-pointer
+                                 border-container text-gray">
+                                <span class="w-6"></span>
+                                <span class="ml-4 text-base text-gray-700 lg:ml-0">
+                                    Ideas For New Products                                </span>
+                            </a>
+                                            </div>
+                            </div>
+                         <a class="flex items-center w-full px-8 py-4 border-b cursor-pointer  border-container level-0 text-gray" href="https://mirasvit.com/about-us.html">
+                    About Us
+                </a>
+
+                <a class="flex items-center w-full px-8 py-4 border-b cursor-pointer  border-container level-0 text-gray" href="https://mirasvit.com/blog.html">
+                    Blog
+                </a>
+
+                <a class="flex items-center w-full px-8 py-4 border-b cursor-pointer  border-container level-0 text-gray" href="https://mirasvit.com/partnership/form/">
+                    Partnership
+                </a>
+
+                <a class="flex items-center w-full px-8 py-4 border-b cursor-pointer  border-container level-0 text-gray" href="https://mirasvit.com/support.html">
+                    Support
+                </a>
+
+                <a class="flex items-center w-full px-8 py-4 border-b cursor-pointer  border-container level-0 text-gray" href="https://mirasvit.com/contact.html">
+                    Contact Us
+                </a>
+        </nav>
+    </div>
+</div>
+
+                
+<nav class="gap-6 hidden lg:flex ml-auto items-center">
+    <a class="text-black font-bold hover:text-red" href="https://mirasvit.com/magento-2-extensions.html">
+        Magento 2 Extensions
+
+        <div class="inline-block bg-yellow-light text-black rounded text-sm px-1">57</div>
+    </a>
+
+    <div class="w-[1px] h-5 bg-divider"></div>
+
+    <a class="text-black font-bold hover:text-red" href="https://mirasvit.com/magento-extensions.html">
+        Magento 1 Extensions
+
+        <div class="inline-block bg-yellow-light text-black rounded text-sm px-1">26</div>
+    </a>
+
+    <div class="hidden xl:inline-block w-[1px] h-5 bg-divider"></div>
+
+    <a class="hidden xl:inline-block text-black font-bold hover:text-red" href="https://mirasvit.com/shopify-apps.html">
+        Shopify Apps
+
+        <div class="inline-block bg-yellow-light text-black rounded text-sm px-1">4</div>
+    </a>
+</nav>
+                
+<div class="ml-auto basis-4/12 hidden lg:block relative" x-data="initMirasvitSearch()" @click.away="closeSearch">
+    <form class="relative" id="search_mini_form" action="https://mirasvit.com/catalogsearch/result/" method="get" autocomplete="off">
+        <label class="hidden" for="search" data-role="minisearch-label">Search</label>
+
+        <input id="search" x-ref="searchInput" type="search" name="q" value="" placeholder="Search entire store here..." maxlength="128" class="w-full form-input py-2 pl-10 pr-4" x-on:keyup.debounce.10="doSearch($refs.searchInput.value)" x-on:click="openSearch" x-on:keydown.debounce.10="startSearch($refs.searchInput.value)">
+
+        <button type="submit" class="absolute left-0 top-0" title="Search" aria-label="Search">
+            <span x-show="!isLoading">
+                <svg width="20" height="20" viewBox="0 0 20 20" style="margin-left: 11px; margin-top: 11px">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M9.1665 3.33268C5.94484 3.33268 3.33317 5.94435 3.33317 9.16602C3.33317 12.3877 5.94484 14.9993 9.1665 14.9993C12.3882 14.9993 14.9998 12.3877 14.9998 9.16602C14.9998 5.94435 12.3882 3.33268 9.1665 3.33268ZM1.6665 9.16602C1.6665 5.02388 5.02437 1.66602 9.1665 1.66602C13.3086 1.66602 16.6665 5.02388 16.6665 9.16602C16.6665 10.9368 16.0528 12.5643 15.0265 13.8473L18.0893 16.9101C18.4147 17.2355 18.4147 17.7631 18.0893 18.0886C17.7638 18.414 17.2362 18.414 16.9107 18.0886L13.848 15.0258C12.5649 16.0523 10.9374 16.666 9.1665 16.666C5.02437 16.666 1.6665 13.3082 1.6665 9.16602Z" fill="#4E4F5F"></path>
+                </svg>
+            </span>
+
+            <svg x-show="isLoading" style="margin-left: 11px; margin-top: 11px; display: none;" class="animate-spin h-5 w-5 text-white" fill="none" viewBox="0 0 24 24">
+                <circle class="opacity-80" cx="12" cy="12" r="10" stroke="#333" stroke-width="2"></circle>
+                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+            </svg>
+        </button>
+    </form>
+
+    <div x-transition="" x-show="isOpen" class="border border-interface overflow-hidden absolute top-0 mt-12 rounded w-full z-50 bg-white" style="display: none;">
+                    <template x-if="hotSearch">
+                <div>
+                    <p class=" uppercase px-4 py-2 text-sm font-semibold">Popular Suggestions</p>
+                    <div class="flex flex-wrap bg-lotion">
+                                                    <span x-on:click="hotSearchClickEvent" class="hover:bg-blue-lighter hover:underline px-4 py-3 text-sm cursor-pointer">Sorting</span>
+                                                    <span x-on:click="hotSearchClickEvent" class="hover:bg-blue-lighter hover:underline px-4 py-3 text-sm cursor-pointer">Search</span>
+                                                    <span x-on:click="hotSearchClickEvent" class="hover:bg-blue-lighter hover:underline px-4 py-3 text-sm cursor-pointer">SEO</span>
+                                                    <span x-on:click="hotSearchClickEvent" class="hover:bg-blue-lighter hover:underline px-4 py-3 text-sm cursor-pointer">RMA</span>
+                                                    <span x-on:click="hotSearchClickEvent" class="hover:bg-blue-lighter hover:underline px-4 py-3 text-sm cursor-pointer">Reports</span>
+                                            </div>
+                </div>
+            </template>
+        
+        <template x-if="searchProductsTotal > 0">
+            <div>
+                <div class="bg-lotion uppercase px-4 py-2 text-sm font-semibold flex items-center justify-end">
+                    Products
+                    <small class="text-gray-500 ml-4" x-html="searchProductsTotal"></small>
+                </div>
+
+                <template x-for="item in searchProducts">
+                    <a x-bind:href="`${item.url}`" class="px-4 py-3 hover:bg-blue-lighter border-b border-gray-100 w-full flex gap-4">
+                        <img x-bind:src="`${item.imageUrl}`" class="rounded shrink-0" width="80px" height="80px">
+                        <div class="w-full">
+                            <div class="text-black" x-html="item.name"></div>
+
+                            <div class="flex item-center justify-between mt-3 lg:flex-col xl:flex-row">
+                                <span class="text-black font-medium text-base" x-html="item.price"></span>
+                            </div>
+                        </div>
+                    </a>
+                </template>
+            </div>
+        </template>
+
+        <template x-if="searchArticleTotal > 0">
+            <div>
+                <div class="bg-lotion uppercase px-4 py-2 text-sm font-semibold flex items-center justify-end">
+                    Knowledge Base
+                    <small class="text-gray-500 ml-4" x-html="searchArticleTotal"></small>
+                </div>
+
+                <template x-for="item in searchArticle">
+                    <a x-bind:href="`${item.url}`" class="w-full flex gap-4 px-4 py-3 hover:bg-blue-lighter border-b border-gray-100">
+                        <div class="text-gray text-sm" x-html="item.name"></div>
+                    </a>
+                </template>
+            </div>
+        </template>
+
+        <template x-if="searchBlogTotal > 0">
+            <div>
+                <div class="bg-lotion uppercase px-4 py-2 text-sm font-semibold flex items-center justify-end">
+                    Blog
+                    <small class="text-gray-500 ml-4" x-html="searchBlogTotal"></small>
+                </div>
+
+                <template x-for="item in searchBlog">
+                    <a x-bind:href="`${item.url}`" class="w-full flex gap-4 px-4 py-3 hover:bg-blue-lighter border-b border-gray-100">
+                        <div class="text-gray text-sm" x-html="item.name"></div>
+                    </a>
+                </template>
+            </div>
+        </template>
+
+        <template x-if="totalItems > 0">
+            <a x-bind:href="urlAll" class="p-4 text-center block hover:bg-blue-lighter text-primary font-semibold" x-html="textAll"></a>
+        </template>
+
+        <template x-if="totalItems == 0 &amp;&amp; !hotSearch">
+            <p class="p-4 text-center" x-html="textEmpty"></p>
+        </template><p class="p-4 text-center" x-html="textEmpty"></p>
+    </div>
+</div>
+
+            </div>
+        </div>
+    </div>
+
+    <!--Cart Drawer-->
+    <div x-data="{...hyva.modal(), ...initCartDrawer()}" @toggle-cart.window="show('dialog', $event)" @hide-cart.window="hide('dialog')" @private-content-loaded.window="getData($event.detail.data)">
+    <div x-bind="overlay('dialog')" x-spread="overlay('dialog')" class="fixed inset-0 bg-black bg-opacity-50 z-50" style="display: none;">
+    <div class="fixed flex justify-center items-center text-left z-10 inset-0">
+        <div x-ref="dialog" role="dialog" aria-modal="true" aria-label="Shopping Cart" class="modal rounded-lg bg-white border border-black p-0 overflow-hidden flex flex-col lg:w-3/5" style="max-height: 90vh">
+
+                            <div class="border-b flex justify-between items-center px-6 py-4">
+                    <span class="text-xl font-bold text-black">Shopping Cart</span>
+                    <a href="https://mirasvit.com/knowledge-base/hyva-compatibility-modules-install.html#" class="cursor-pointer text-gray hover:text-black" @click.prevent="hide()">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24" width="24" height="24" role="img"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 18 6M6 6l12 12"></path><title>x</title></svg>
+                    </a>
+                </div>
+            
+            <div class="overflow-x-hidden overflow-y-visible grow">
+                    <div>
+        <template x-if="cart &amp;&amp; cart.summary_count">
+            <div>
+                <div class="flex flex-col grow">
+                        
+    
+                        
+    
+                        <div class="relative grid gap-4 px-6 pt-6 pb-2">
+                            <template x-for="item in cartItems">
+                                <div class="flex items-start gap-4 pb-4 border-b last:border-none">
+                                    <a :href="item.product_url" style="width: 100px;height: 100px">
+                                        <img class="rounded" :src="item.product_image.src" :width="item.product_image.width" :height="item.product_image.height" loading="lazy">
+                                    </a>
+                                    <div class="grow gap-2 flex flex-col h-full">
+                                        <div class="grow">
+                                            <div>
+                                                <p class="text-lg text-black font-semibold">
+                                                    <span x-html="item.qty"></span> x <span x-html="item.product_name"></span>
+                                                </p>
+                                            </div>
+                                            
+                                            <template x-for="option in item.options" class="flex gap-4">
+                                                <div class="pt-2 flex gap-2">
+                                                    <p class="text-black text-sm" x-text="option.label + ':'"></p>
+                                                    <p class="text-sm" x-html="option.value"></p>
+                                                </div>
+                                            </template>
+                                        </div>
+                                       
+                                        <span class="text-xl text-black font-bold" x-html="item.product_price"></span>
+                                    </div>
+                                    <div class="flex flex-col gap-3">
+                                        <a :href="item.configure_url" x-show="item.product_type !== 'grouped'" class="inline-flex group">
+                                            <svg class="w-5 h-5 fill-gray group-hover:fill-black" viewBox="0 0 24 24">
+                                                <use xlink:href="#edit"></use>
+                                            </svg>
+                                        </a>
+                                        <button class="inline-flex group" @click="deleteItemFromCart(item.item_id)">
+                                            <svg class="w-5 h-5 fill-gray group-hover:fill-black" viewBox="0 0 24 24">
+                                                <use xlink:href="#remove"></use>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                </div>
+                            </template>
+                        </div>
+                </div>
+                
+                
+                
+                <div class="sticky bottom-0 border-t bg-white">
+                    <div class="flex justify-between px-6 py-4 items-center">
+                        <div class="text-xl font-semibold">Total:</div>
+                        <span class="text-black font-bold text-h2" x-html="cart.subtotal"></span>
+                    </div>
+                    <div class="px-6 pb-6 grid md:grid-cols-2 gap-4 items-center">
+                        <a href="https://mirasvit.com/checkout/cart/" class="btn btn-outline-primary btn-lg">View and Edit Cart</a>
+   
+                        <a @click.prevent.stop="$dispatch('toggle-authentication', {url: 'https://mirasvit.com/checkout/'});" href="https://mirasvit.com/checkout/" class="btn btn-lg btn-success">
+                            Proceed To Checkout</a>
+                        </div>    
+                    </div>
+                    
+                    
+                </div>
+                
+    
+                <div class="flex flex-row justify-center items-center w-full h-full fixed select-none z-50" style="left: 50%;top: 50%;transform: translateX(-50%) translateY(-50%);background: rgba(255,255,255,0.7);" x-show.important="isLoading" x-transition:enter="ease-out duration-200" x-transition:enter-start="opacity-0" x-transition:enter-end="opacity-100" x-transition:leave="ease-in duration-200" x-transition:leave-start="opacity-100" x-transition:leave-end="opacity-0">
+    <!-- By Sam Herbert (@sherb), for everyone. More @ http://goo.gl/7AJzbL -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 57 57" stroke="currentColor" class="text-primary" width="57" height="57" role="img">
+    <g fill="none" fill-rule="evenodd">
+        <g transform="translate(1 1)" stroke-width="2">
+            <circle cx="5" cy="50" r="5">
+                <animate attributeName="cy" begin="0s" dur="2.2s" values="50;5;50;50" calcMode="linear" repeatCount="indefinite"></animate>
+                <animate attributeName="cx" begin="0s" dur="2.2s" values="5;27;49;5" calcMode="linear" repeatCount="indefinite"></animate>
+            </circle>
+            <circle cx="27" cy="5" r="5">
+                <animate attributeName="cy" begin="0s" dur="2.2s" from="5" to="5" values="5;50;50;5" calcMode="linear" repeatCount="indefinite"></animate>
+                <animate attributeName="cx" begin="0s" dur="2.2s" from="27" to="27" values="27;49;5;27" calcMode="linear" repeatCount="indefinite"></animate>
+            </circle>
+            <circle cx="49" cy="50" r="5">
+                <animate attributeName="cy" begin="0s" dur="2.2s" values="50;50;5;50" calcMode="linear" repeatCount="indefinite"></animate>
+                <animate attributeName="cx" from="49" to="49" begin="0s" dur="2.2s" values="49;5;27;49" calcMode="linear" repeatCount="indefinite"></animate>
+            </circle>
+        </g>
+    </g>
+<title>loader</title></svg>
+    <div class="ml-10 text-primary text-xl">
+        Loading...    </div>
+</div>
+            
+        </template>
+        
+        <template x-if="cart &amp;&amp; cart.summary_count == 0">
+            <div class="p-6">
+                <div class="message info mb-0">You have no items in your shopping cart.</div>
+            </div>
+        </template><div class="p-6">
+                <div class="message info mb-0">You have no items in your shopping cart.</div>
+            </div>
+    </div>            </div>
+        </div>
+    </div>
+    </div>
+</div>
+
+
+
+    <!--Authentication Pop-Up-->
+    <div x-data="{...hyva.modal(), ...initAuthentication()}" @toggle-authentication.window="$dispatch('hide-cart');setEventData($event.detail);forceAuthentication ? show('dialog65c64c20d02a8', $event) : redirectIfAuthenticated(event)" @private-content-loaded.window="onPrivateContentLoaded($event.detail.data)" <div="" x-bind="overlay('dialog65c64c20d02a8')" x-spread="overlay('dialog65c64c20d02a8')" class="fixed inset-0 bg-black bg-opacity-50 z-50" style="display: none;">
+    <div class="fixed flex justify-center items-center text-left z-10 inset-0">
+        <div x-ref="dialog65c64c20d02a8" role="dialog" aria-modal="true" aria-label="Log In" class="modal rounded-lg bg-white border border-black p-0 overflow-hidden flex flex-col w-[640px]" style="max-height: 90vh">
+
+                            <div class="border-b flex justify-between items-center px-6 py-4">
+                    <span class="text-xl font-bold text-black">Log In</span>
+                    <a href="https://mirasvit.com/knowledge-base/hyva-compatibility-modules-install.html#" class="cursor-pointer text-gray hover:text-black" @click.prevent="hide()">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24" width="24" height="24" role="img"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 18 6M6 6l12 12"></path><title>x</title></svg>
+                    </a>
+                </div>
+            
+            <div class="overflow-x-hidden overflow-y-visible grow">
+                    <div class="p-6">
+        <div class="flex flex-col lg:flex-row gap-8">
+            <div class="lg:border-r lg:pr-8 relative lg:w-[380px]">
+                <form class="form form-login" method="post" @submit.prevent="submitForm();" id="login-form">
+                    
+                    
+                    <div class="fieldset login">
+                        <div class="field email ">
+                            <label class="required" for="form-login-username" form="login-form">Email Address</label>
+                            <div class="control">
+                                <input name="username" id="form-login-username" x-ref="customer-email" x-on:change="resetErrors()" type="email" required="" class="form-input input-text" tabindex="1">
+                            </div>
+                        </div>
+                        <div class="field password mb-2">
+                            <label for="form-login-password" class="required" form="login-form">Password</label>
+                            <div class="control">
+                                <input name="password" id="form-login-password" type="password" class="form-input input-text" required="" x-ref="customer-password" x-on:change="resetErrors()" tabindex="2">
+                            </div>
+                            <span x-text="errorMessage" class="text-error text-sm"></span>
+                        </div>
+        
+                        <div class="flex justify-end text-sm">
+                            <a href="https://mirasvit.com/customer/account/forgotpassword/" tabindex="4" class="hover:underline">Forgot Your Password?</a>
+                        </div>
+
+                        <div class="pt-4 pb-3">
+                            <button type="submit" tabindex="3" class="w-full block btn btn-primary shadow-none" x-text="isLoading ? 'Signing In...' : 'Sign In'">Sign In</button>
+                        </div>
+                    </div>
+                </form>
+                
+                <div class="flex justify-center">
+                    <a href="https://mirasvit.com/customer/account/create/" tabindex="5" class="hover:underline">Create an Account</a>
+                </div>
+                <div class="hidden lg:block absolute bg-white text-sm text-subdued" style="top:45%; right: -8px;">or</div>
+            </div>
+            <div class="flex flex-grow flex-col items-center">
+                <div class="mb-3">Continue with</div>
+                
+<div class="flex flex-col w-full items-center justify-center gap-4" x-data="initSocialLogin()">
+                        <a x-on:click.prevent="login" href="https://mirasvit.com/mst_social/account/login/provider/google/" data-element="social-login" title="Sign in with Google" class="btn btn-lg flex justify-center gap-3 btn-tetriary w-full">
+                <svg class="w-6 h-6">
+                    <use xlink:href="#google"></use>
+                </svg>
+                <span class="font-semibold">Google</span>
+            </a>
+                    <a x-on:click.prevent="login" href="https://mirasvit.com/mst_social/account/login/provider/facebook/" data-element="social-login" title="Sign in with Facebook" class="btn btn-lg flex justify-center gap-3 btn-tetriary w-full">
+                <svg class="w-6 h-6">
+                    <use xlink:href="#facebook"></use>
+                </svg>
+                <span class="font-semibold">Facebook</span>
+            </a>
+            </div>
+    
+            </div>
+        </div>
+    </div>            </div>
+        </div>
+    </div>
+    </div>
+</div>
+
+
+</header></div><div class="top-container">    <nav aria-label="Breadcrumb">
+        <div class="container">
+            <ol class="items list-reset pt-6 flex flex-wrap text-sm font-medium">
+                                    <li class="item flex">
+                                                                            <a href="https://mirasvit.com/" class="no-underline hover:underline" title="Go to Home Page">Home</a>
+                                            </li>
+                                    <li class="item flex">
+                                                    <svg class="w-5 h-5 fill-gray mx-2">
+                                <use xlink:href="#crumb"></use>
+                            </svg>
+                                                                            <a href="https://mirasvit.com/knowledge-base.html" class="no-underline hover:underline" title="Knowledge base">Knowledge base</a>
+                                            </li>
+                                    <li class="item flex">
+                                                    <svg class="w-5 h-5 fill-gray mx-2">
+                                <use xlink:href="#crumb"></use>
+                            </svg>
+                                                                            <a href="https://mirasvit.com/knowledge-base/magento-2.html" class="no-underline hover:underline" title="Magento 2">Magento 2</a>
+                                            </li>
+                                    <li class="item flex">
+                                                    <svg class="w-5 h-5 fill-gray mx-2">
+                                <use xlink:href="#crumb"></use>
+                            </svg>
+                                                                            <a href="https://mirasvit.com/knowledge-base/magento-2-general.html" class="no-underline hover:underline" title="General Questions">General Questions</a>
+                                            </li>
+                                    <li class="item hidden lg:flex">
+                                                    <svg class="w-5 h-5 fill-gray mx-2">
+                                <use xlink:href="#crumb"></use>
+                            </svg>
+                                                                            <span class="text-secondary">How to install Hyva compatibility modules</span>
+                                            </li>
+                            </ol>
+        </div>
+    </nav>
+</div><main id="maincontent" class="page-main"><div id="contentarea" tabindex="-1"></div>
+<div class="page messages">
+<section id="messages" x-data="initMessages()" x-bind="eventListeners">
+    <template x-if="!isEmpty()">
+        <div class="w-full">
+            <div role="alert" class="messages container mx-auto py-3">
+                <template x-for="(message, index) in messages" :key="index">
+                    <div>
+                        <template x-if="message">
+                            <div class="message" :class="message.type" :ui-id="'message-' + message.type">
+                                <span x-html="message.text"></span>
+                                <a href="about:blank#" class="close cursor-pointer absolute text-gray hover:text-black" style="right: 10px" title="close" @click.prevent="removeMessage(index)">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" viewBox="0 0 24 24" class="text-secondary" width="18" height="18" role="img"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18 18 6M6 6l12 12"></path><title>x</title></svg>
+                                </a>
+                            </div>
+                        </template>
+                    </div>
+                </template>
+            </div>
+        </div>
+    </template>
+</section>
+</div>    <div class="container lg:py-6 py-3 page-title">
+        <h1 class="lg:text-h1 md:text-h2 text-h3">
+            <span class="base" data-ui-id="page-title-wrapper">How to install Hyva compatibility modules</span>        </h1>
+            </div>
+<div class="columns"><aside class="sidebar sidebar-main" style=""><div class="kb__sidebar">    <div class="card mb-6">
+        <div class="grid">
+                                                            
+                                    <a class="bmx:link font-semibold flex items-center" href="https://mirasvit.com/knowledge-base/magento-2-rma.html">
+                        <svg class="w-5 h-5 fill-red mr-3 -ml-2">
+                            <use xlink:href="#crumb"></use>
+                        </svg>
+                        <div class="flex-grow">
+                            Return Merchandise Authorization                        </div>
+                    </a>
+                                <div class="bmx:hr !my-2 last:hidden"></div>
+                                            
+                                    <a class="bmx:link font-semibold flex items-center" href="https://mirasvit.com/knowledge-base/magento-2-improved-sorting.html">
+                        <svg class="w-5 h-5 fill-red mr-3 -ml-2">
+                            <use xlink:href="#crumb"></use>
+                        </svg>
+                        <div class="flex-grow">
+                            Improved Sorting                        </div>
+                    </a>
+                                <div class="bmx:hr !my-2 last:hidden"></div>
+                                            
+                                    <a class="bmx:link font-semibold flex items-center" href="https://mirasvit.com/knowledge-base/magento-2-cache-warmer.html">
+                        <svg class="w-5 h-5 fill-red mr-3 -ml-2">
+                            <use xlink:href="#crumb"></use>
+                        </svg>
+                        <div class="flex-grow">
+                            Cache Warmer                        </div>
+                    </a>
+                                <div class="bmx:hr !my-2 last:hidden"></div>
+                                            
+                                    <a class="bmx:link font-semibold flex items-center" href="https://mirasvit.com/knowledge-base/magento-2-reports.html">
+                        <svg class="w-5 h-5 fill-red mr-3 -ml-2">
+                            <use xlink:href="#crumb"></use>
+                        </svg>
+                        <div class="flex-grow">
+                            Advanced Reports                        </div>
+                    </a>
+                                <div class="bmx:hr !my-2 last:hidden"></div>
+                                            
+                                    <a class="bmx:link font-semibold flex items-center" href="https://mirasvit.com/knowledge-base/magento-2-reward-points.html">
+                        <svg class="w-5 h-5 fill-red mr-3 -ml-2">
+                            <use xlink:href="#crumb"></use>
+                        </svg>
+                        <div class="flex-grow">
+                            Reward Points                        </div>
+                    </a>
+                                <div class="bmx:hr !my-2 last:hidden"></div>
+                                            
+                                    <a class="bmx:link font-semibold flex items-center" href="https://mirasvit.com/knowledge-base/magento-2-follow-up-email.html">
+                        <svg class="w-5 h-5 fill-red mr-3 -ml-2">
+                            <use xlink:href="#crumb"></use>
+                        </svg>
+                        <div class="flex-grow">
+                            Follow-Up Email                        </div>
+                    </a>
+                                <div class="bmx:hr !my-2 last:hidden"></div>
+                                                                                                                                            
+                                    <div class="flex items-center">
+                        <svg class="w-5 h-5 fill-red mr-3 -ml-2">
+                            <use xlink:href="#crumb"></use>
+                        </svg>
+                        <strong class="flex-grow text-blue">General Questions</strong>
+                    </div>
+                                <div class="bmx:hr !my-2 last:hidden"></div>
+                                            
+                                    <a class="bmx:link font-semibold flex items-center" href="https://mirasvit.com/knowledge-base/magento-2-helpdesk.html">
+                        <svg class="w-5 h-5 fill-red mr-3 -ml-2">
+                            <use xlink:href="#crumb"></use>
+                        </svg>
+                        <div class="flex-grow">
+                            Help Desk                        </div>
+                    </a>
+                                <div class="bmx:hr !my-2 last:hidden"></div>
+                                                                                                                                            
+                                    <a class="bmx:link font-semibold flex items-center" href="https://mirasvit.com/knowledge-base/magento-2-sphinx-search.html">
+                        <svg class="w-5 h-5 fill-red mr-3 -ml-2">
+                            <use xlink:href="#crumb"></use>
+                        </svg>
+                        <div class="flex-grow">
+                            Sphinx Search                        </div>
+                    </a>
+                                <div class="bmx:hr !my-2 last:hidden"></div>
+                                            
+                                    <a class="bmx:link font-semibold flex items-center" href="https://mirasvit.com/knowledge-base/magento-2-elastic-search.html">
+                        <svg class="w-5 h-5 fill-red mr-3 -ml-2">
+                            <use xlink:href="#crumb"></use>
+                        </svg>
+                        <div class="flex-grow">
+                            Elastic Search                        </div>
+                    </a>
+                                <div class="bmx:hr !my-2 last:hidden"></div>
+                                            
+                                    <a class="bmx:link font-semibold flex items-center" href="https://mirasvit.com/knowledge-base/magento-2-tech.html">
+                        <svg class="w-5 h-5 fill-red mr-3 -ml-2">
+                            <use xlink:href="#crumb"></use>
+                        </svg>
+                        <div class="flex-grow">
+                            Tech Questions                        </div>
+                    </a>
+                                <div class="bmx:hr !my-2 last:hidden"></div>
+                                                            
+                                    <a class="bmx:link font-semibold flex items-center" href="https://mirasvit.com/knowledge-base/magento-1-general.html">
+                        <svg class="w-5 h-5 fill-red mr-3 -ml-2">
+                            <use xlink:href="#crumb"></use>
+                        </svg>
+                        <div class="flex-grow">
+                            General Questions                        </div>
+                    </a>
+                                <div class="bmx:hr !my-2 last:hidden"></div>
+                                            
+                                    <a class="bmx:link font-semibold flex items-center" href="https://mirasvit.com/knowledge-base/magento-1-tech.html">
+                        <svg class="w-5 h-5 fill-red mr-3 -ml-2">
+                            <use xlink:href="#crumb"></use>
+                        </svg>
+                        <div class="flex-grow">
+                            Tech Questions                        </div>
+                    </a>
+                                <div class="bmx:hr !my-2 last:hidden"></div>
+                    </div>
+    </div>
+<div data-banner-placeholder="1" data-loaded="1" class="mst-banner__placeholder  mst-banner__placeholder-">
+    <div class="mstBanner-placeholder__rotatorRenderer">
+    <div data-banner="1"><div class="rounded-lg mb-6 pb-6 text-center bg-cultured">
+<div class="p-6">
+<div class="text-h2 mb-6">Get Discounts</div>
+<div class="text-h4 text-red mb-0">10% off</div>
+<div class="text-black mb-6">for 2 extensions</div>
+
+<div class="text-h4 text-red mb-0">15% off</div>
+<div class="text-black">for 3 and more extensions</div>
+</div>
+<svg width="308" height="40" viewBox="0 0 308 40" style="max-width:100%">
+<path d="M154 40L154 36.3636L308 36.3636L308 40L154 40Z" fill="url(#paint0_linear_15589_18838)"></path>
+<path d="M154 32.7273L154 29.0909L308 29.0909L308 32.7273L154 32.7273Z" fill="url(#paint1_linear_15589_18838)"></path>
+<path d="M154 25.4545L154 21.8182L308 21.8182L308 25.4545L154 25.4545Z" fill="url(#paint2_linear_15589_18838)"></path>
+<path d="M154 18.1818L154 14.5455L308 14.5455L308 18.1818L154 18.1818Z" fill="url(#paint3_linear_15589_18838)"></path>
+<path d="M154 10.9091L154 7.27273L308 7.27273L308 10.9091L154 10.9091Z" fill="url(#paint4_linear_15589_18838)"></path>
+<path d="M154 3.63637L154 3.8147e-06L308 -2.91686e-06L308 3.63636L154 3.63637Z" fill="url(#paint5_linear_15589_18838)"></path>
+<path d="M24 39.9999C24 34.7471 25.0346 29.5456 27.0448 24.6926C29.055 19.8396 32.0014 15.43 35.7157 11.7157C39.4301 8.00136 43.8397 5.05499 48.6927 3.0448C53.5457 1.03462 58.7472 -5.88132e-06 64 -1.74844e-06C69.2529 2.38444e-06 74.4543 1.03464 79.3074 3.04483C84.1604 5.05502 88.57 8.0014 92.2843 11.7157C95.9986 15.4301 98.945 19.8397 100.955 24.6927C102.965 29.5457 104 34.7471 104 40L64 39.9999L24 39.9999Z" fill="url(#paint6_linear_15589_18838)"></path>
+<rect width="28" height="28" transform="matrix(0.710761 -0.703433 0.710761 0.703433 107.6 20)" fill="#0B31A6"></rect>
+<defs>
+<linearGradient id="paint0_linear_15589_18838" x1="206.36" y1="17.7273" x2="268.169" y2="-91.3128" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0A30A5"></stop>
+<stop offset="1" stop-color="#DFECFF"></stop>
+</linearGradient>
+<linearGradient id="paint1_linear_15589_18838" x1="206.36" y1="17.7273" x2="268.169" y2="-91.3128" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0A30A5"></stop>
+<stop offset="1" stop-color="#DFECFF"></stop>
+</linearGradient>
+<linearGradient id="paint2_linear_15589_18838" x1="206.36" y1="17.7273" x2="268.169" y2="-91.3128" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0A30A5"></stop>
+<stop offset="1" stop-color="#DFECFF"></stop>
+</linearGradient>
+<linearGradient id="paint3_linear_15589_18838" x1="206.36" y1="17.7273" x2="268.169" y2="-91.3128" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0A30A5"></stop>
+<stop offset="1" stop-color="#DFECFF"></stop>
+</linearGradient>
+<linearGradient id="paint4_linear_15589_18838" x1="206.36" y1="17.7273" x2="268.169" y2="-91.3128" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0A30A5"></stop>
+<stop offset="1" stop-color="#DFECFF"></stop>
+</linearGradient>
+<linearGradient id="paint5_linear_15589_18838" x1="206.36" y1="17.7273" x2="268.169" y2="-91.3128" gradientUnits="userSpaceOnUse">
+<stop stop-color="#0A30A5"></stop>
+<stop offset="1" stop-color="#DFECFF"></stop>
+</linearGradient>
+<linearGradient id="paint6_linear_15589_18838" x1="64" y1="52.2962" x2="64" y2="-1.74846e-06" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FA6C3C"></stop>
+<stop offset="1" stop-color="#FFB14B"></stop>
+</linearGradient>
+</defs>
+</svg>
+
+</div></div></div>
+</div>
+
+</div></aside><div class="column main">
+<div x-data="initWarmerTrack()" @private-content-loaded.window="sendStats()"></div>
+
+<span data-mage-init="{&quot;emailCapture&quot;: {&quot;url&quot;: &quot;https://mirasvit.com/event/action/capture/&quot;}}"></span>
+
+<div class="card mx-auto overflow-hidden">
+    <div class="bmx:content mb-6">
+        <p>Hyvä Theme is a popular frontend solution for Magento 2, designed to enhance the performance and user experience of Magento stores. It relies on compatibility modules to integrate seamlessly with existing Magento 2 extensions.</p>
+
+<p>Follow a detailed instruction guide below to ensure the proper integration of Hyvä with Magento modules you want to install in your store.</p>
+
+<h3>1. Prerequisites</h3>
+
+<ul>
+<li><strong>Magento 2 Installation:</strong> Ensure you have a Magento 2 installation compatible with Hyvä Themes. You should have Magento 2.4.x and above, but it's always recommended to use the latest version for security and performance reasons.</li>
+<li><strong>Access to Server:</strong> You should have SSH access to your server and user rights to execute commands.</li>
+<li><strong>Composer:</strong> Magento 2 and Hyvä use Composer for dependency management. Ensure Composer is installed and accessible on your Magento installation.
+Additionally, check if the PHP version is 7.4, 8.1 or 8.2.</li>
+</ul>
+
+
+
+<blockquote>
+  <p><strong>Note</strong>: Backup your Magento installation</p>
+  
+  <p>Before making any changes to your Magento 2 installation, it's crucial to create a backup of your system, including the database and files. This ensures you can easily revert to a stable state if anything goes wrong during the installation process.</p>
+  
+  <p>Read on <a href="https://mirasvit.com/blog/how-to-install-magento-2-extension.html?utm_source=miasvit_kb&amp;utm_medium=mirasvit_kb&amp;utm_campaign=mirasvit_kb" rel="dofollow" target="_blank">how to do a Magento backup</a>.</p>
+</blockquote>
+
+<h3>2. Navigate to Magento root directory</h3>
+
+<p>Connect to your Magento server via an SSH and change your current directory to the root of your Magento 2 installation with the following :</p>
+
+<pre><code>cd /path/to/your/magento2
+</code></pre>
+
+<p>Activate Maintenance Mode:</p>
+
+<pre><code>php bin/magento maintenance:enable
+</code></pre>
+
+<p>This command will put your Magento store into maintenance mode, displaying a maintenance page to visitors.</p>
+
+<p>After completing compatibility module installation verify that everything is working correctly, and disable maintenance mode to allow users back onto the store:</p>
+
+<pre><code>php bin/magento maintenance:disable
+</code></pre>
+
+<h3>3. Check your Hyvä Theme</h3>
+
+<p>Before installing compatibility modules, you must have Hyvä Theme installed and have a valid licence. Follow these steps:</p>
+
+<ul>
+<li><p>Check the Hyvä licence key is present in the auth.json file in your Magento folder. If necessary, add the licence key to auth.json with the following commands. Replace <em>yourLicenseAuthentificationKey</em> and <em>yourProjectName</em> with the key you have obtained and your project name respectively:</p>
+
+<pre><code>composer config --auth http-basic.hyva-themes.repo.packagist.com token yourLicenseAuthentificationKey
+composer config repositories.private-packagist composer https://hyva-themes.repo.packagist.com/yourProjectName/
+</code></pre>
+
+<ul>
+<li>Add Hyvä repository. Use Composer to add the Hyvä Theme repository to your Magento project:</li>
+</ul>
+
+<pre><code>composer config repositories.hyva-themes composer https://repo.hyva.io
+</code></pre></li>
+</ul>
+
+<h3>3. Identify required compatibility modules</h3>
+
+<p>Refer to the documentation of third-party extensions you are using to know which of them require compatibility modules.</p>
+
+<p>Hyvä Themes provide compatibility for various popular extensions, but you need to check for each extension specifically.</p>
+
+<h4>Mirasvit modules compatibility with Hyvä</h4>
+
+<div class="grid-container">
+
+&nbsp;
+<table cellspacing="0" cellpadding="0">
+
+<tbody><tr>
+<th>Magento Module</th>
+<th>Composer name for Hyvä compatibility module</th>
+<th>Hyvä compatibility module install reference</th>
+</tr>
+
+
+<tr>
+<td>Advanced SEO Suite for Magento 2</td>
+<td>composer require hyva-themes/magento2-mirasvit-seo</td>
+<td><a href="https://mirasvit.com/docs/module-seo/current/setup/installation#install-the-extension-for-hyva" target="_blank" rel="noopener">Advanced SEO Suite Hyvä installation manual</a></td>
+</tr>
+<tr>
+<td>Affiliate for Magento 2</td>
+<td>composer require hyva-themes/magento2-mirasvit-affiliate</td>
+<td><a href="https://mirasvit.com/docs/module-affiliate/current/setup/installation#install-the-extension-for-hyva" target="_blank" rel="noopener">Affiliate Hyvä installation manual</a></td>
+</tr>
+<tr>
+<td>Automatic Related Products for Magento 2</td>
+<td>composer require hyva-themes/magento2-mirasvit-related:*</td>
+<td><a href="https://mirasvit.com/docs/module-related/current/setup/installation#install-the-extension-for-hyva" target="_blank" rel="noopener">Automatic Related Products Hyvä installation manual</a></td>
+</tr>
+<tr>
+<td>Blog MX for Magento 2</td>
+<td>composer require mirasvit/module-blog-mx-hyva:*</td>
+<td><a href="https://mirasvit.com/docs/module-blog-mx/current/setup/installation#install-the-extension-for-hyva" target="_blank" rel="noopener">Blog MX Hyvä installation manual</a></td>
+</tr>
+<tr>
+<td>Custom Form Builder for Magento 2</td>
+<td>composer require mirasvit/module-form-builder-hyva:*</td>
+<td><a href="https://mirasvit.com/docs/module-form-builder/current/setup/installation#install-the-extension-for-hyva" target="_blank" rel="noopener">Custom Form Builder Hyvä installation manual</a></td>
+</tr>
+
+
+
+<tr>
+<td>Full Page Cache Warmer for Magento 2</td>
+<td>composer require mirasvit/module-cache-warmer-hyva:*</td>
+<td><a href="https://mirasvit.com/docs/module-cache-warmer/current/setup/installation" target="_blank" rel="noopener">Full Page Cache Warmer Hyvä installation manual</a></td>
+</tr>
+<tr>
+<td>GDPR for Magento 2</td>
+<td>composer require hyva-themes/magento2-mirasvit-gdpr</td>
+<td><a href="https://mirasvit.com/docs/module-gdpr/current/setup/installation#install-the-extension-for-hyva" target="_blank" rel="noopener">GDPR Hyvä installation manual</a></td>
+</tr>
+<tr>
+<td>Google Tag Manager for Magento 2</td>
+<td>composer require mirasvit/module-gtm-hyva:*</td>
+<td><a href="https://mirasvit.com/docs/module-gtm/current/setup/installation#install-the-extension-for-hyva" target="_blank" rel="noopener">Google Tag Manager Hyvä installation manual</a></td>
+</tr>
+<tr>
+<td>Help Desk MX for Magento 2</td>
+<td>composer require hyva-themes/magento2-mirasvit-helpdesk</td>
+<td><a href="https://mirasvit.com/docs/module-helpdesk/current/setup/installation#install-the-extension-for-hyva" target="_blank" rel="noopener">Help Desk MX Hyvä installation manual</a></td>
+</tr>
+<tr>
+<td>Layered Navigation for Magento 2</td>
+<td>composer require mirasvit/module-navigation-hyva:*</td>
+<td><a href="https://mirasvit.com/docs/module-navigation/current/setup/installation#install-the-extension-for-hyva" target="_blank" rel="noopener">Layered Navigation Hyvä installation manual</a></td>
+</tr>
+<tr>
+<td>Product Attachments for Magento 2</td>
+<td>composer require hyva-themes/magento2-mirasvit-attachment</td>
+<td><a href="https://mirasvit.com/docs/module-attachment/current/setup/installation#install-the-extension-for-hyva" target="_blank" rel="noopener">Product Attachments Hyvä installation manual</a></td>
+</tr>
+<tr>
+<td>Product Labels for Magento 2</td>
+<td>composer require hyva-themes/magento2-mirasvit-catalog-label</td>
+<td><a href="https://mirasvit.com/docs/module-cataloglabel/current/setup/installation" target="_blank" rel="noopener">Product Labels Hyvä installation manual</a></td>
+</tr>
+<tr>
+<td>Promo Banners for Magento 2</td>
+<td>composer require hyva-themes/magento2-mirasvit-banner</td>
+<td><a href="https://mirasvit.com/docs/module-banner/current/setup/installation#install-the-extension-for-hyva" target="_blank" rel="noopener">Promo Banners Hyvä installation manual</a></td>
+</tr>
+<tr>
+<td>Reward Points + Referral program for Magento 2</td>
+<td>composer require mirasvit/module-rewards-hyva:*</td>
+<td><a href="https://mirasvit.com/docs/module-rewards/current/setup/installation#install-the-extension-for-hyva" target="_blank" rel="noopener">Reward Points + Referral program Hyvä installation manual</a></td>
+</tr>
+<tr>
+<td>RMA for Magento 2</td>
+<td>composer require mirasvit/module-rma-hyva:*</td>
+<td><a href="https://mirasvit.com/docs/module-rma/current/setup/installation#install-the-extension-for-hyva" target="_blank" rel="noopener">RMA Hyvä installation manual</a></td>
+</tr>
+<tr>
+<td>Search Ultimate for Magento 2</td>
+<td>composer require hyva-themes/magento2-mirasvit-search-autocomplete</td>
+<td><a href="https://mirasvit.com/docs/module-search-ultimate/current/setup/installation#install-the-extension-for-hyva" target="_blank" rel="noopener">Search Ultimate Hyvä installation manual</a></td>
+</tr>
+<tr>
+<td>Store Credit &amp; Refund for Magento 2</td>
+<td>composer require mirasvit/module-credit-hyva:*</td>
+<td><a href="https://mirasvit.com/docs/module-credit/current/setup/installation#install-the-extension-for-hyva">Store Credit &amp; Refund Hyvä installation manual</a></td>
+</tr>
+
+</tbody></table>
+</div>
+
+<h3>4. Install compatibility module</h3>
+
+<p>Once you've identified the required compatibility modules, you can install them. Depending on how the compatibility module is distributed, you can use Composer or manually upload the files.</p>
+
+<h4>Using Composer</h4>
+
+<p>Most Hyvä compatibility modules can be installed via Composer. For each module, follow these steps:</p>
+
+<p>Use Composer to require the compatibility module. The command might look like this:</p>
+
+<pre><code>composer require hyva-themes/hyva-compatibility-magento2-module-name
+</code></pre>
+
+<p>Replace <code>hyva-compatibility-magento2-module-name</code> with the actual name of the compatibility module you're installing.</p>
+
+<h4>Installing compatibility module manually</h4>
+
+<p>If the module is not available via Composer, you may need to download its files manually from the source (for example, a GitHub repository). Upload the module files to the appropriate directories in your Magento installation.</p>
+
+<h3>5. Enable the Module</h3>
+
+<p>After installation, enable the module and run the setup upgrade process:</p>
+
+<pre><code>bin/magento module:enable VendorName_ModuleName 
+
+bin/magento setup:upgrade
+
+bin/magento cache:clean
+</code></pre>
+
+<p>Replace <code>VendorName</code> and <code>ModuleName</code> with the actual vendor and module name.</p>
+
+<p>Execute the <code>php bin/magento module:status</code> to get the list of all modules installed in your store. In the Disabled section locate newly installed module with its name formatted as <code>VendorName_ModuleName</code>.</p>
+
+<h3>6. Test for problems</h3>
+
+<p>After installing the compatibility module, thoroughly test your site, focusing on the functionality related to the compatibility module of the Magento extension. Ensure that there are no conflicts and that performance meets your expectations.</p>
+
+<p>If you encounter issues during installation or after installing a compatibility module, consult the documentation for the module, seek support from module developer or Hyvä Theme developer.</p>
+    </div>
+
+    <div class="flex gap-3 justify-end">
+                    <a href="https://mirasvit.com/knowledge-base/magento-2-general.html" class="rounded-full border text-sm px-4 py-1 text-gray hover:bg-cultured hover:no-underline">General Questions</a>
+        
+            </div>
+</div>
+
+
+</div></div></main><footer class="page-footer"><div class="bg-black mt-6">
+    <div class="container text-white">
+        <div class="grid md:grid-cols-12 pt-16">
+            <div class="lg:col-span-3 md:col-span-4 mb-12">
+                <a href="https://mirasvit.com/" class="mb-8 block hover:opacity-75">
+                    <svg width="154" height="32" viewBox="0 0 154 32">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M8.22901 1.14958L16.0802 23.2214L23.8893 1.14958H32.1603V31.582H25.8416V23.2632L26.4714 8.90399L18.2214 31.582H13.8969L5.66794 8.92489L6.29771 23.2632V31.582H0V1.14958H8.22901ZM43.6641 31.582H37.5763V8.96669H43.6641V31.582ZM37.2195 3.1143C37.2195 2.20857 37.5239 1.4631 38.1326 0.877858C38.7414 0.292616 39.5706 0 40.6202 0C41.6559 0 42.4815 0.292616 43.0973 0.877858C43.7131 1.4631 44.021 2.20857 44.021 3.1143C44.021 4.03397 43.7096 4.78641 43.0868 5.37165C42.4641 5.95689 41.6419 6.24951 40.6202 6.24951C39.5986 6.24951 38.7764 5.95689 38.1536 5.37165C37.5308 4.78641 37.2195 4.03397 37.2195 3.1143ZM61.4237 14.631C60.598 14.5195 59.8702 14.4637 59.2405 14.4637C56.9453 14.4637 55.4408 15.2371 54.7271 16.7838V31.582H48.6603V8.96669H54.3912L54.5592 11.663C55.7767 9.58675 57.4631 8.54866 59.6183 8.54866C60.2901 8.54866 60.9198 8.63923 61.5076 8.82038L61.4237 14.631ZM77.5038 31.582C77.2239 31.0385 77.021 30.3627 76.895 29.5545C75.4256 31.1849 73.5153 32 71.1641 32C68.9389 32 67.0951 31.359 65.6326 30.0771C64.1702 28.7951 63.4389 27.1788 63.4389 25.228C63.4389 22.8313 64.3311 20.992 66.1155 19.71C67.8998 18.428 70.4784 17.7801 73.8512 17.7662H76.6431V16.4703C76.6431 15.4252 76.3737 14.5892 75.8349 13.9621C75.2961 13.3351 74.4459 13.0216 73.2844 13.0216C72.2627 13.0216 71.4615 13.2654 70.8807 13.7531C70.2999 14.2408 70.0095 14.9096 70.0095 15.7596H63.9427C63.9427 14.4498 64.3486 13.2375 65.1603 12.1228C65.972 11.0081 67.1196 10.1337 68.6031 9.49967C70.0865 8.86566 71.7519 8.54866 73.5992 8.54866C76.3982 8.54866 78.6199 9.24885 80.2643 10.6492C81.9087 12.0496 82.7309 14.0178 82.7309 16.5539V26.3566C82.7449 28.5025 83.0458 30.1258 83.6336 31.2267V31.582H77.5038ZM72.4866 27.3808C73.3823 27.3808 74.208 27.1822 74.9637 26.7851C75.7195 26.388 76.2793 25.855 76.6431 25.1862V21.2985H74.376C71.339 21.2985 69.7226 22.3436 69.5267 24.4337L69.5057 24.789C69.5057 25.5415 69.7716 26.1615 70.3034 26.6493C70.8352 27.137 71.563 27.3808 72.4866 27.3808ZM99.6927 25.3325C99.6927 24.5939 99.3254 24.0122 98.5907 23.5872C97.8559 23.1622 96.6769 22.7825 95.0534 22.4481C89.6514 21.3194 86.9504 19.0342 86.9504 15.5924C86.9504 13.5859 87.7866 11.9103 89.459 10.5656C91.1314 9.22098 93.3181 8.54866 96.0191 8.54866C98.9021 8.54866 101.208 9.22447 102.936 10.5761C104.664 11.9277 105.529 13.6834 105.529 15.8432H99.4618C99.4618 14.9793 99.1819 14.2652 98.6221 13.7008C98.0623 13.1365 97.1877 12.8543 95.9981 12.8543C94.9765 12.8543 94.1858 13.0843 93.626 13.5441C93.0662 14.0039 92.7863 14.5892 92.7863 15.2998C92.7863 15.9687 93.1046 16.5086 93.7414 16.9197C94.3782 17.3307 95.4523 17.686 96.9637 17.9856C98.4752 18.2852 99.7487 18.6231 100.784 18.9993C103.989 20.1698 105.592 22.1972 105.592 25.0816C105.592 27.1439 104.703 28.8125 102.926 30.0875C101.148 31.3625 98.8531 32 96.0401 32C94.1368 32 92.4469 31.6621 90.9704 30.9863C89.4939 30.3105 88.3359 29.3839 87.4962 28.2064C86.6565 27.029 86.2366 25.7575 86.2366 24.3919H91.9885C92.0445 25.4648 92.4434 26.287 93.1851 26.8583C93.9268 27.4296 94.9205 27.7152 96.166 27.7152C97.3276 27.7152 98.2058 27.4958 98.8006 27.0568C99.3954 26.6179 99.6927 26.0431 99.6927 25.3325ZM117.998 24.2038L122.218 8.96669H128.557L120.895 31.582H115.101L107.439 8.96669H113.779L117.998 24.2038ZM137.626 31.582H131.538V8.96669H137.626V31.582ZM131.181 3.1143C131.181 2.20857 131.486 1.4631 132.094 0.877858C132.703 0.292616 133.532 0 134.582 0C135.618 0 136.443 0.292616 137.059 0.877858C137.675 1.4631 137.983 2.20857 137.983 3.1143C137.983 4.03397 137.671 4.78641 137.049 5.37165C136.426 5.95689 135.604 6.24951 134.582 6.24951C133.56 6.24951 132.738 5.95689 132.115 5.37165C131.493 4.78641 131.181 4.03397 131.181 3.1143ZM149.885 3.40692V8.96669H153.769V13.3978H149.885V24.6845C149.885 25.5206 150.046 26.1197 150.368 26.482C150.69 26.8443 151.306 27.0255 152.216 27.0255C152.887 27.0255 153.482 26.9767 154 26.8792V31.4566C152.81 31.8189 151.586 32 150.326 32C146.072 32 143.903 29.8611 143.819 25.5833V13.3978H140.502V8.96669H143.819V3.40692H149.885Z" fill="white"></path>
+                    </svg>
+                </a>
+
+                <strong class="block text-xl mb-4">Contacts</strong>
+
+                <address class="mb-6 not-italic">
+                    <strong class="block mb-2">Headquarter</strong>
+                    <span class="text-sm">San Francisco, USA</span>
+                </address>
+
+                <address class="mb-6 not-italic">
+                    <strong class="block mb-2">Development &amp; support office</strong>
+                    <span class="text-sm block">Kyiv, Ukraine</span>
+                    <a class="text-sm text-white" href="mailto:sales@mirasvit.com">sales@mirasvit.com</a>
+                </address>
+
+                <div class="flex gap-2">
+                    <a href="https://www.facebook.com/MirasvitMagento" rel="nofollow" target="_blank" aria-label="Facebook" class="hover:scale-110">
+                        <svg height="24px" viewBox="0 0 512 512" width="24px">
+                            <path d="M288,192v-38.1c0-17.2,3.8-25.9,30.5-25.9H352V64h-55.9c-68.5,0-91.1,31.4-91.1,85.3V192h-45v64h45v192h83V256h56.4l7.6-64  H288z" fill="#ffffff"></path>
+                        </svg>
+                    </a>
+                    <a href="https://twitter.com/mirasvit" rel="nofollow" target="_blank" aria-label="Twitter" class="hover:scale-110">
+                        <svg height="24px" viewBox="0 0 56.693 56.693" width="24px">
+                            <path d="M52.837,15.065c-1.811,0.805-3.76,1.348-5.805,1.591c2.088-1.25,3.689-3.23,4.444-5.592c-1.953,1.159-4.115,2-6.418,2.454  c-1.843-1.964-4.47-3.192-7.377-3.192c-5.581,0-10.106,4.525-10.106,10.107c0,0.791,0.089,1.562,0.262,2.303  c-8.4-0.422-15.848-4.445-20.833-10.56c-0.87,1.492-1.368,3.228-1.368,5.082c0,3.506,1.784,6.6,4.496,8.412  c-1.656-0.053-3.215-0.508-4.578-1.265c-0.001,0.042-0.001,0.085-0.001,0.128c0,4.896,3.484,8.98,8.108,9.91  c-0.848,0.23-1.741,0.354-2.663,0.354c-0.652,0-1.285-0.063-1.902-0.182c1.287,4.015,5.019,6.938,9.441,7.019  c-3.459,2.711-7.816,4.327-12.552,4.327c-0.815,0-1.62-0.048-2.411-0.142c4.474,2.869,9.786,4.541,15.493,4.541  c18.591,0,28.756-15.4,28.756-28.756c0-0.438-0.009-0.875-0.028-1.309C49.769,18.873,51.483,17.092,52.837,15.065z" fill="#ffffff"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="lg:col-span-2 md:col-span-4 mb-12">
+                <strong class="block text-xl mb-4">Company</strong>
+
+                <div class="grid gap-2">
+                    <a class="hover:underline text-white" href="https://mirasvit.com/about-us.html">About Mirasvit</a>
+                    <a class="hover:underline text-white" href="https://mirasvit.com/partners.html">Our partners</a>
+                    <a class="hover:underline text-white" href="https://mirasvit.com/contact.html">Contact us</a>
+                </div>
+            </div>
+
+            <div class="lg:col-span-2 md:col-span-4 mb-12">
+                <strong class="block text-xl mb-4">Resources</strong>
+
+                <div class="grid gap-2">
+                    <a class="hover:underline text-white" href="https://mirasvit.com/support.html">Support</a>
+                    <a class="hover:underline text-white" href="https://mirasvit.com/blog.html">Blog</a>
+                    <a class="hover:underline text-white" href="https://mirasvit.com/rewards-policy.html">Discount program</a>
+                    <a class="hover:underline text-white" href="https://mirasvit.com/affiliate-program.html">Affiliate program</a>
+                    <a class="hover:underline text-white" href="https://mirasvit.com/knowledge-base.html">Knowledge Base</a>
+                    <a class="hover:underline text-white" href="https://mirasvit.com/extension-comparisons.html">Extension Comparisons</a>
+                </div>
+            </div>
+
+            <div class="lg:col-span-2 md:col-span-4 mb-12">
+                <strong class="block text-xl mb-4">Legal</strong>
+
+                <div class="grid gap-2">
+                    <a class="hover:underline text-white" href="https://mirasvit.com/license-agreement.html">License Agreement</a>
+                    <a class="hover:underline text-white" href="https://mirasvit.com/license-agreement.html#refund">Refund Policy</a>
+                    <a class="hover:underline text-white" href="https://mirasvit.com/privacy-policy.html">Privacy Policy</a>
+                </div>
+            </div>
+
+            <div class="lg:col-span-3 md:col-span-4 mb-12 d-none d-md-block relative">
+                
+<div x-data="initNewsletterForm()">
+    <strong class="text-xl mb-4 block">Only good news</strong>
+    <p class="mb-4">New updates and great discounts for our customers</p>
+    <button x-on:click="visible=!visible" x-show="!visible" class="btn btn-lg w-full" rel="nofollow" target="_blank">
+        Subscribe
+    </button>
+
+    <form class="form subscribe" action="https://mirasvit.com/newsletter/subscriber/new/" method="post" @submit.prevent="submitForm()" x-show="visible" id="newsletter-validate-detail" style="display: none;">
+
+        <div class="flex flex-wrap justify-center gap-2 md:justify-start">
+            <label for="newsletter-subscribe" class="sr-only">
+                Email Address            </label>
+            <input name="email" type="email" required="" id="newsletter-subscribe" class="form-input inline-flex w-full text-gray" placeholder="Enter your email address">
+                                    <button class="btn btn-lg w-full">
+                Subscribe            </button>
+        </div>
+        <div>
+            <template x-if="displayErrorMessage">
+                <p class="flex items-center text-red">
+                    <template x-for="errorMessage in errorMessages">
+                        <span x-html="errorMessage"></span>
+                    </template>
+                </p>
+            </template>
+        </div>
+        <div class="w-full">
+                    </div>
+    </form>
+</div>
+            </div>
+        </div>
+
+        <div class="flex items-center place-content-between py-4">
+            <div class="align-items-center flex">
+                <svg width="40" height="25" viewBox="0 0 40 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M24.2734 8.88605V21.301L39.9985 25V0L24.2734 8.88605ZM29.9448 14.6259L38.0222 23.1718L25.8202 20.2806L29.9448 14.6259ZM30.3315 14.0731L38.6666 2.59354V22.8741L30.3315 14.0731ZM37.5496 2.97619L25.6483 19.3452V9.69388L37.5496 2.97619Z" fill="white"></path>
+                    <path d="M5.1218e-09 24.9154L22.5565 21.3015V10.8423L5.1218e-09 0.0429688V24.9154ZM15.6392 14.5838L2.87864 2.93413L20.7949 11.5226L15.6392 14.5838ZM15.0377 14.9239L1.33191 23.0872V2.46644L15.0377 14.9239ZM2.62085 23.1297L21.1816 12.0753V20.1535L2.62085 23.1297Z" fill="white"></path>
+                </svg>
+
+                <a href="https://sense.pro/" rel="nofollow" target="_blank" class="ml-3 text-white text-xs">Designed by<br> Sense Production</a>
+            </div>
+
+            <div class="flex-grow-1 justify-content-center align-content-center none md:flex">
+                <span class="icon icon-visa mx-6"></span>
+                <span class="icon icon-paypal mx-6"></span>
+                <span class="icon icon-mastercard mx-6"></span>
+
+                <a href="https://www.dmca.com/Protection/Status.aspx?ID=ecc5ac6e-6b60-41e0-8b51-3335a4b86cd8" title="DMCA.com Protection Status" class="dmca-badge" target="_blank" rel="nofollow">
+                    <img src="https://images.dmca.com/Badges/dmca-badge-w100-5x1-01.png?ID=ecc5ac6e-6b60-41e0-8b51-3335a4b86cd8" alt="DMCA.com Protection Status" loading="lazy">
+                </a>
+            </div>
+
+            <small class="copyright">
+    <span>© 2024 Mirasvit. All Rights Reserved.</span>
+</small>
+        </div>
+    </div>
+</div>
+
+<svg class="hidden">
+    <symbol id="star" width="16" height="16" viewBox="0 0 16 16">
+        <path d="M8 12.194L3.67385 14.5L4.50037 9.61567L1 6.15672L5.83693 5.44403L8 1L10.1631 5.44403L15 6.15672L11.4996 9.61567L12.3261 14.5L8 12.194Z"></path>
+    </symbol>
+
+    <symbol id="crumb" width="21" height="20" viewBox="0 0 21 20">
+        <path d="M11.4767 9.99999L7.35167 5.87499L8.53 4.69666L13.8333 9.99999L8.53 15.3033L7.35167 14.125L11.4767 9.99999Z"></path>
+    </symbol>
+
+    <symbol id="edit" width="24" height="24" viewBox="0 0 24 24">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M18.5 4.84375C18.2026 4.84375 17.9174 4.96114 17.7071 5.1701L16.9142 5.95797L18.5 7.53369L19.2929 6.74582C19.397 6.64236 19.4796 6.51953 19.536 6.38435C19.5923 6.24916 19.6213 6.10428 19.6213 5.95796C19.6213 5.81164 19.5923 5.66675 19.536 5.53157C19.4796 5.39639 19.397 5.27356 19.2929 5.1701C19.1888 5.06663 19.0652 4.98456 18.9291 4.92857C18.7931 4.87257 18.6473 4.84375 18.5 4.84375ZM19.2106 9.6381L20.7071 8.15106C20.997 7.86306 21.2269 7.52115 21.3837 7.14486C21.5406 6.76856 21.6213 6.36525 21.6213 5.95796C21.6213 5.55066 21.5406 5.14735 21.3837 4.77106C21.2269 4.39477 20.997 4.05286 20.7071 3.76486C20.4173 3.47686 20.0732 3.2484 19.6945 3.09253C19.3158 2.93667 18.9099 2.85645 18.5 2.85645C17.6722 2.85645 16.8783 3.18321 16.2929 3.76486L3.79291 16.1855C3.66475 16.3129 3.57384 16.4724 3.52988 16.6472L2.52988 20.6218C2.44469 20.9604 2.54453 21.3186 2.79291 21.5654C3.04129 21.8122 3.40178 21.9114 3.74256 21.8268L7.74255 20.8331C7.91838 20.7894 8.07896 20.6991 8.20712 20.5717L19.2036 9.64499C19.2048 9.64385 19.206 9.64271 19.2071 9.64156C19.2083 9.64041 19.2094 9.63926 19.2106 9.6381ZM17.0858 8.93893L15.5 7.36321L5.40298 17.3962L4.87439 19.4971L6.98877 18.9719L17.0858 8.93893ZM11.5 20.8628C11.5 20.314 11.9477 19.8691 12.5 19.8691H21.5C22.0523 19.8691 22.5 20.314 22.5 20.8628C22.5 21.4116 22.0523 21.8564 21.5 21.8564H12.5C11.9477 21.8564 11.5 21.4116 11.5 20.8628Z"></path>
+    </symbol>
+
+    <symbol id="remove" width="24" height="24" viewBox="0 0 24 24">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M9.83211 3.68855C9.59745 3.92321 9.5 4.18168 9.5 4.35645V5.35645H15.5V4.35645C15.5 4.18168 15.4025 3.92321 15.1679 3.68855C14.9332 3.4539 14.6748 3.35645 14.5 3.35645H10.5C10.3252 3.35645 10.0668 3.4539 9.83211 3.68855ZM17.5 5.35645V4.35645C17.5 3.53121 17.0975 2.78968 16.5821 2.27434C16.0668 1.75899 15.3252 1.35645 14.5 1.35645H10.5C9.67477 1.35645 8.93324 1.75899 8.41789 2.27434C7.90255 2.78968 7.5 3.53121 7.5 4.35645V5.35645H3.5C2.94772 5.35645 2.5 5.80416 2.5 6.35645C2.5 6.90873 2.94772 7.35645 3.5 7.35645H4.5V20.3564C4.5 21.1817 4.90255 21.9232 5.41789 22.4386C5.93324 22.9539 6.67477 23.3564 7.5 23.3564H17.5C18.3252 23.3564 19.0668 22.9539 19.5821 22.4386C20.0975 21.9232 20.5 21.1817 20.5 20.3564V7.35645H21.5C22.0523 7.35645 22.5 6.90873 22.5 6.35645C22.5 5.80416 22.0523 5.35645 21.5 5.35645H17.5ZM6.5 7.35645V20.3564C6.5 20.5312 6.59745 20.7897 6.83211 21.0243C7.06676 21.259 7.32523 21.3564 7.5 21.3564H17.5C17.6748 21.3564 17.9332 21.259 18.1679 21.0243C18.4025 20.7897 18.5 20.5312 18.5 20.3564V7.35645H6.5ZM10.5 10.3564C11.0523 10.3564 11.5 10.8042 11.5 11.3564V17.3564C11.5 17.9087 11.0523 18.3564 10.5 18.3564C9.94772 18.3564 9.5 17.9087 9.5 17.3564V11.3564C9.5 10.8042 9.94772 10.3564 10.5 10.3564ZM14.5 10.3564C15.0523 10.3564 15.5 10.8042 15.5 11.3564V17.3564C15.5 17.9087 15.0523 18.3564 14.5 18.3564C13.9477 18.3564 13.5 17.9087 13.5 17.3564V11.3564C13.5 10.8042 13.9477 10.3564 14.5 10.3564Z"></path>
+    </symbol>
+
+    <symbol id="reward" width="24" height="24" viewBox="0 0 24 24">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M12 24C18.6274 24 24 18.6274 24 12C24 5.37263 18.6275 7.88556e-05 12.0001 0C12.0001 0 12 0 12 0C5.37258 0 0 5.37258 0 12C0 18.6274 5.37258 24 12 24ZM12.0001 11.9999L6.0002 5.99995L12.0001 0L18.0001 5.99995L12.0001 11.9999ZM12.0001 11.9999L6.0002 18L12.0001 23.9999L18.0001 18L12.0001 11.9999Z"></path>
+    </symbol>
+
+    <symbol id="user" width="20" height="20" viewBox="0 0 20 20">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M9.99967 3.33366C8.61896 3.33366 7.49967 4.45295 7.49967 5.83366C7.49967 7.21437 8.61896 8.33366 9.99967 8.33366C11.3804 8.33366 12.4997 7.21437 12.4997 5.83366C12.4997 4.45295 11.3804 3.33366 9.99967 3.33366ZM5.83301 5.83366C5.83301 3.53247 7.69849 1.66699 9.99967 1.66699C12.3009 1.66699 14.1663 3.53247 14.1663 5.83366C14.1663 8.13485 12.3009 10.0003 9.99967 10.0003C7.69849 10.0003 5.83301 8.13485 5.83301 5.83366ZM4.5534 12.8874C5.3348 12.106 6.39461 11.667 7.49967 11.667H12.4997C13.6047 11.667 14.6646 12.106 15.446 12.8874C16.2274 13.6688 16.6663 14.7286 16.6663 15.8337V17.5003C16.6663 17.9606 16.2932 18.3337 15.833 18.3337C15.3728 18.3337 14.9997 17.9606 14.9997 17.5003V15.8337C14.9997 15.1706 14.7363 14.5347 14.2674 14.0659C13.7986 13.5971 13.1627 13.3337 12.4997 13.3337H7.49967C6.83663 13.3337 6.20075 13.5971 5.73191 14.0659C5.26307 14.5347 4.99967 15.1706 4.99967 15.8337V17.5003C4.99967 17.9606 4.62658 18.3337 4.16634 18.3337C3.7061 18.3337 3.33301 17.9606 3.33301 17.5003V15.8337C3.33301 14.7286 3.77199 13.6688 4.5534 12.8874Z"></path>
+    </symbol>
+
+    <symbol id="time" width="20" height="20" viewBox="0 0 20 20">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M10.0003 3.33366C6.31843 3.33366 3.33366 6.31843 3.33366 10.0003C3.33366 13.6822 6.31843 16.667 10.0003 16.667C13.6822 16.667 16.667 13.6822 16.667 10.0003C16.667 6.31843 13.6822 3.33366 10.0003 3.33366ZM1.66699 10.0003C1.66699 5.39795 5.39795 1.66699 10.0003 1.66699C14.6027 1.66699 18.3337 5.39795 18.3337 10.0003C18.3337 14.6027 14.6027 18.3337 10.0003 18.3337C5.39795 18.3337 1.66699 14.6027 1.66699 10.0003ZM10.0003 4.66699C10.4606 4.66699 10.8337 5.04009 10.8337 5.50033V9.4853L13.373 10.755C13.7847 10.9608 13.9515 11.4614 13.7457 11.873C13.5399 12.2847 13.0393 12.4515 12.6276 12.2457L9.62765 10.7457C9.34533 10.6045 9.16699 10.316 9.16699 10.0003V5.50033C9.16699 5.04009 9.54009 4.66699 10.0003 4.66699Z"></path>
+    </symbol>
+
+    <symbol id="google" width="24" height="24" viewBox="0 0 100 100">
+        <g id="Icons" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+            <g id="google" fill-rule="nonzero">
+                <g id="Group">
+                    <path d="M81.7142277,11.415866 L65.632595,24.8852538 C58.0472716,20.1366684 48.7169155,19.0866899 40.2659222,22.030651 C31.8149288,24.9746121 25.1563979,31.5944282 22.1632073,40.0281109 L5.61218688,27.0485191 C12.521191,13.6278042 25.1362702,4.05788927 39.9222366,1.02060039 C54.708203,-2.01668849 70.0742338,1.8054307 81.7142277,11.415866 L81.7142277,11.415866 Z" id="Shape" fill="#EF4337"></path>
+                    <path d="M22.2856563,60.1097436 L5.95912565,73.538315 C-1.83197617,59.0508904 -1.9922566,41.6566466 5.53055422,27.0281109 L22.0815746,40.0077027 C19.8051851,46.5274619 19.8773686,53.6375446 22.2856563,60.1097436 L22.2856563,60.1097436 Z" id="Shape" fill="#F9BA16"></path>
+                    <path d="M81.2040236,88.8036211 C69.6514463,98.087726 54.569572,101.755825 40.0435822,98.8143516 C25.5175924,95.8728781 13.050911,86.6262713 6.02035014,73.5791313 L22.3468808,60.1505599 C25.396924,68.3846699 31.9531146,74.8343739 40.2360622,77.7491826 C48.5190099,80.6639913 57.6694964,79.7415418 65.2040236,75.2321925 L81.2040236,88.8036211 Z" id="Shape" fill="#2DB34A"></path>
+                    <path d="M99.8570848,49.9056619 C99.8778976,65.0289594 93.0220004,79.3414895 81.2244318,88.8036211 L65.1427991,75.2321925 C70.9106647,71.7600281 75.3232167,66.4260949 77.6530032,60.1097436 L51.122391,60.1097436 L51.122391,40.8036211 L98.9387175,40.8036211 C99.5237077,43.8029945 99.8311292,46.8498837 99.8570848,49.9056619 L99.8570848,49.9056619 Z" id="Shape" fill="#6186C4"></path>
+                </g>
+            </g>
+        </g>
+    </symbol>
+
+    <symbol id="facebook" width="24" height="24" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;" viewBox="0 0 512 512">
+        <g>
+            <path d="M512,256c0,-141.385 -114.615,-256 -256,-256c-141.385,0 -256,114.615 -256,256c0,127.777 93.616,233.685 216,252.89l0,-178.89l-65,0l0,-74l65,0l0,-56.4c0,-64.16 38.219,-99.6 96.695,-99.6c28.009,0 57.305,5 57.305,5l0,63l-32.281,0c-31.801,0 -41.719,19.733 -41.719,39.978l0,48.022l71,0l-11.35,74l-59.65,0l0,178.89c122.385,-19.205 216,-125.113 216,-252.89Z" style="fill:#1877f2;fill-rule:nonzero;"></path>
+            <path d="M355.65,330l11.35,-74l-71,0l0,-48.022c0,-20.245 9.917,-39.978 41.719,-39.978l32.281,0l0,-63c0,0 -29.297,-5 -57.305,-5c-58.476,0 -96.695,35.44 -96.695,99.6l0,56.4l-65,0l0,74l65,0l0,178.89c13.033,2.045 26.392,3.11 40,3.11c13.608,0 26.966,-1.065 40,-3.11l0,-178.89l59.65,0Z" style="fill:#fff;fill-rule:nonzero;"></path>
+        </g>
+    </symbol>
+
+    <symbol id="arrow" fill="none" viewBox="0 0 24 24" width="24" height="24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+    </symbol>
+
+    <symbol id="open-in-new" viewBox="0 0 24 24">
+        <path d="M14,3V5H17.59L7.76,14.83L9.17,16.24L19,6.41V10H21V3M19,19H5V5H12V3H5C3.89,3 3,3.9 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V12H19V19Z"></path>
+    </symbol>
+
+    <symbol id="reward-outline" width="24" height="24" viewBox="0 0 25 25" fill="none">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M11.4506 23.307L6.5 18.3565L12.5 12.3564L18.5 18.3565L13.5494 23.307C19.1323 22.7787 23.5 18.0776 23.5 12.3564C23.5 6.63527 19.1323 1.93423 13.5494 1.40585L18.5 6.35642L12.5 12.3564L6.5 6.35642L11.4506 1.40585C5.86771 1.93423 1.5 6.63527 1.5 12.3564C1.5 18.0776 5.86771 22.7787 11.4506 23.307ZM12.5 24.3564C19.1274 24.3564 24.5 18.9839 24.5 12.3564C24.5 5.72903 19.1274 0.356445 12.5 0.356445C5.87258 0.356445 0.5 5.72903 0.5 12.3564C0.5 18.9839 5.87258 24.3564 12.5 24.3564Z" fill="#1A141F"></path>
+    </symbol>
+
+    <symbol id="coupon" width="24" height="24" viewBox="0 0 25 25" fill="none">
+        <path d="M2.5 9.85645V4.35645C2.5 4.09123 2.60536 3.83687 2.79289 3.64934C2.98043 3.4618 3.23478 3.35645 3.5 3.35645H21.5C21.7652 3.35645 22.0196 3.4618 22.2071 3.64934C22.3946 3.83687 22.5 4.09123 22.5 4.35645V9.85645C21.837 9.85645 21.2011 10.1198 20.7322 10.5887C20.2634 11.0575 20 11.6934 20 12.3564C20 13.0195 20.2634 13.6554 20.7322 14.1242C21.2011 14.5931 21.837 14.8564 22.5 14.8564V20.3564C22.5 20.6217 22.3946 20.876 22.2071 21.0636C22.0196 21.2511 21.7652 21.3564 21.5 21.3564H3.5C3.23478 21.3564 2.98043 21.2511 2.79289 21.0636C2.60536 20.876 2.5 20.6217 2.5 20.3564V14.8564C3.16304 14.8564 3.79893 14.5931 4.26777 14.1242C4.73661 13.6554 5 13.0195 5 12.3564C5 11.6934 4.73661 11.0575 4.26777 10.5887C3.79893 10.1198 3.16304 9.85645 2.5 9.85645ZM14.5 5.35645H4.5V8.32445C5.25121 8.69674 5.88347 9.2715 6.3255 9.9839C6.76754 10.6963 7.00176 11.518 7.00176 12.3564C7.00176 13.1948 6.76754 14.0166 6.3255 14.729C5.88347 15.4414 5.25121 16.0161 4.5 16.3884V19.3564H14.5V5.35645ZM16.5 5.35645V19.3564H20.5V16.3884C19.7488 16.0161 19.1165 15.4414 18.6745 14.729C18.2325 14.0166 17.9982 13.1948 17.9982 12.3564C17.9982 11.518 18.2325 10.6963 18.6745 9.9839C19.1165 9.2715 19.7488 8.69674 20.5 8.32445V5.35645H16.5Z" fill="#1A141F"></path>
+    </symbol>
+
+    <symbol id="smile-great" width="36" height="36" viewBox="0 0 36 36" fill="none">
+        <path d="M18 0C8.05645 0 0 8.05645 0 18C0 27.9435 8.05645 36 18 36C27.9435 36 36 27.9435 36 18C36 8.05645 27.9435 0 18 0ZM18 32.5161C9.99435 32.5161 3.48387 26.0056 3.48387 18C3.48387 9.99435 9.99435 3.48387 18 3.48387C26.0056 3.48387 32.5161 9.99435 32.5161 18C32.5161 26.0056 26.0056 32.5161 18 32.5161ZM12.1935 16.8387C13.4782 16.8387 14.5161 15.8008 14.5161 14.5161C14.5161 13.2315 13.4782 12.1935 12.1935 12.1935C10.9089 12.1935 9.87097 13.2315 9.87097 14.5161C9.87097 15.8008 10.9089 16.8387 12.1935 16.8387ZM23.8065 16.8387C25.0911 16.8387 26.129 15.8008 26.129 14.5161C26.129 13.2315 25.0911 12.1935 23.8065 12.1935C22.5218 12.1935 21.4839 13.2315 21.4839 14.5161C21.4839 15.8008 22.5218 16.8387 23.8065 16.8387ZM24.0968 22.1081C22.5871 23.9226 20.3589 24.9677 18 24.9677C15.6411 24.9677 13.4129 23.9298 11.9032 22.1081C11.2863 21.3677 10.1831 21.2734 9.45 21.8831C8.70968 22.5 8.61532 23.596 9.225 24.3363C11.4024 26.9492 14.6032 28.4444 18 28.4444C21.3968 28.4444 24.5976 26.9492 26.775 24.3363C27.3919 23.596 27.2903 22.5 26.55 21.8831C25.8169 21.2734 24.7137 21.3677 24.0968 22.1081Z" fill="#00A569"></path>
+    </symbol>
+    <symbol id="smile-ok" width="36" height="36" viewBox="0 0 36 36" fill="none">
+        <path d="M18 0C8.05645 0 0 8.05645 0 18C0 27.9435 8.05645 36 18 36C27.9435 36 36 27.9435 36 18C36 8.05645 27.9435 0 18 0ZM18 32.5161C9.99435 32.5161 3.48387 26.0056 3.48387 18C3.48387 9.99435 9.99435 3.48387 18 3.48387C26.0056 3.48387 32.5161 9.99435 32.5161 18C32.5161 26.0056 26.0056 32.5161 18 32.5161ZM12.1935 16.8387C13.4782 16.8387 14.5161 15.8008 14.5161 14.5161C14.5161 13.2315 13.4782 12.1935 12.1935 12.1935C10.9089 12.1935 9.87097 13.2315 9.87097 14.5161C9.87097 15.8008 10.9089 16.8387 12.1935 16.8387ZM23.8065 12.1935C22.5218 12.1935 21.4839 13.2315 21.4839 14.5161C21.4839 15.8008 22.5218 16.8387 23.8065 16.8387C25.0911 16.8387 26.129 15.8008 26.129 14.5161C26.129 13.2315 25.0911 12.1935 23.8065 12.1935ZM24.3871 22.6452H11.6129C10.6548 22.6452 9.87097 23.429 9.87097 24.3871C9.87097 25.3452 10.6548 26.129 11.6129 26.129H24.3871C25.3452 26.129 26.129 25.3452 26.129 24.3871C26.129 23.429 25.3452 22.6452 24.3871 22.6452Z" fill="#FFA800"></path>
+    </symbol>
+    <symbol id="smile-bad" width="36" height="36" viewBox="0 0 36 36" fill="none">
+        <path d="M18 0C8.05645 0 0 8.05645 0 18C0 27.9435 8.05645 36 18 36C27.9435 36 36 27.9435 36 18C36 8.05645 27.9435 0 18 0ZM18 32.5161C9.99435 32.5161 3.48387 26.0056 3.48387 18C3.48387 9.99435 9.99435 3.48387 18 3.48387C26.0056 3.48387 32.5161 9.99435 32.5161 18C32.5161 26.0056 26.0056 32.5161 18 32.5161ZM12.1935 16.8387C13.4782 16.8387 14.5161 15.8008 14.5161 14.5161C14.5161 13.2315 13.4782 12.1935 12.1935 12.1935C10.9089 12.1935 9.87097 13.2315 9.87097 14.5161C9.87097 15.8008 10.9089 16.8387 12.1935 16.8387ZM23.8065 12.1935C22.5218 12.1935 21.4839 13.2315 21.4839 14.5161C21.4839 15.8008 22.5218 16.8387 23.8065 16.8387C25.0911 16.8387 26.129 15.8008 26.129 14.5161C26.129 13.2315 25.0911 12.1935 23.8065 12.1935ZM18 21.4839C15.0823 21.4839 12.3387 22.7685 10.4661 25.0113C9.84919 25.7516 9.95081 26.8476 10.6911 27.4645C11.4315 28.0742 12.5274 27.9798 13.1444 27.2395C14.3492 25.7952 16.1202 24.9605 18 24.9605C19.8798 24.9605 21.6508 25.7879 22.8556 27.2395C23.4435 27.9435 24.5323 28.1032 25.3089 27.4645C26.0492 26.8476 26.1435 25.7516 25.5339 25.0113C23.6613 22.7685 20.9177 21.4839 18 21.4839Z" fill="#FB3004"></path>
+    </symbol>
+</svg>
+
+</footer>
+
+<div data-mage-init="{&quot;Mirasvit_Related\/js\/track245&quot;:{&quot;callbackUrl&quot;:&quot;https:\/\/mirasvit.com\/mstRelated\/analytics\/track\/&quot;,&quot;cookieName&quot;:&quot;mst_related_session_id&quot;}}"></div>
+
+
+
+
+
+
+
+<!-- Meta Pixel Code -->
+
+<!-- End Meta Pixel Code -->
+
+<div class="flex flex-row justify-center items-center w-full h-full fixed select-none z-50" style="left: 50%; top: 50%; transform: translateX(-50%) translateY(-50%); background: rgba(255, 255, 255, 0.7); display: none !important;" x-show.important="visible" x-data="initGlobalLoader()" @show-loader.window="visible=true" @hide-loader.window="visible=false" x-transition:enter="ease-out duration-200" x-transition:enter-start="opacity-0" x-transition:enter-end="opacity-100" x-transition:leave="ease-in duration-200" x-transition:leave-start="opacity-100" x-transition:leave-end="opacity-0">
+    <svg class="animate-spin h-10 w-10 text-white" fill="none" viewBox="0 0 24 24">
+        <circle class="opacity-80" cx="12" cy="12" r="10" stroke="#082fa4" stroke-width="4"></circle>
+        <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+    </svg>
+    <div class="ml-5 text-secondary text-xl">Loading...</div>
+</div>
+    <div x-data="initZopim()" @private-content-loaded.window="setZopimData($event.detail.data)">
+
+    
+
+    
+
+<div x-data="initAffiliateJs()"></div>
+</div>
+<div x-data="initGTM()" @private-content-loaded.window="setGTMData($event.detail.data)"></div>
+
+
+<div x-data="initMixpanel()" @private-content-loaded.window="setMixpanelData($event.detail.data)"></div>
+
+
+
+
+
+<iframe data-product="web_widget" title="No content" role="presentation" tabindex="-1" allow="microphone *" aria-hidden="true" src="cid:frame-8C2C20B0163B45C92B17B1A112818487@mhtml.blink" style="width: 0px; height: 0px; border: 0px; position: absolute; top: -9999px;"></iframe><div><div class="grecaptcha-badge" data-style="bottomright" style="width: 256px; height: 60px; position: fixed; visibility: hidden; display: block; transition: right 0.3s ease 0s; bottom: 14px; right: -186px; box-shadow: gray 0px 0px 5px; border-radius: 2px; overflow: hidden;"><div class="grecaptcha-logo"><iframe title="reCAPTCHA" width="256" height="60" role="presentation" name="a-lz2z7sg05eqg" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="cid:frame-B17DDC7A6E284F3C949EA1404C128586@mhtml.blink"></iframe></div><div class="grecaptcha-error"></div><textarea id="g-recaptcha-response-100000" name="g-recaptcha-response" class="g-recaptcha-response" style="width: 250px; height: 40px; border: 1px solid rgb(193, 193, 193); margin: 10px 25px; padding: 0px; resize: none; display: none;"></textarea></div><iframe style="display: none;"></iframe></div><div><iframe title="Opens a widget where you can chat to one of our agents" id="launcher" tabindex="0" style="color-scheme: light; width: 108px; height: 50px; padding: 0px; margin: 10px 20px; position: fixed; bottom: 0px; overflow: visible; opacity: 1; border: 0px; z-index: 999998; transition-duration: 250ms; transition-timing-function: cubic-bezier(0.645, 0.045, 0.355, 1); transition-property: opacity, top, bottom; right: 0px;"></iframe></div></body></html>
