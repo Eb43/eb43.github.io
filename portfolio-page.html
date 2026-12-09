@@ -892,15 +892,7 @@
 <a aria-label="Asus T100_ когда Windows решила поиграть в трансформеров _ MTS TODAY.mht, (File)" class="article-link" href="https://eb43.github.io/articles/Asus%20T100_%20%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0%20Windows%20%D1%80%D0%B5%D1%88%D0%B8%D0%BB%D0%B0%20%D0%BF%D0%BE%D0%B8%D0%B3%D1%80%D0%B0%D1%82%D1%8C%20%D0%B2%20%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%BE%D1%80%D0%BC%D0%B5%D1%80%D0%BE%D0%B2%20_%20MTS%20TODAY.mht" title="Asus T100_ когда Windows решила поиграть в трансформеров _ MTS TODAY.mht">Asus T100_ когда Windows решила поиграть в трансформеров _ MTS TODAY.mht</a>
 </div>
 </div>
-<!-- Right column (Videos) -->
-<!-- oLD
-            <div class="right-column">
-                <h3 class="video-section-title">Recent Videos</h3>
-                <div id="video-container" >
-                    Loading latest videos...
-                </div>
-            </div>
-            -->
+
 <!-- Right column (Videos) -->
 <div class="right-column">
 
@@ -957,51 +949,18 @@
             }
         }
     </script>
-<script>
-        // YouTube videos loading
-        document.addEventListener("DOMContentLoaded", function () {
-            const channelId = "UCx40bJIQeHEaGliHL0mELiQ"; // Replace with the actual YouTube Channel ID
-            const rssUrl = `https://www.youtube.com/feeds/videos.xml?channel_id=UCx40bJIQeHEaGliHL0mELiQ`;
-            //const proxyUrl = `https://api.allorigins.win/raw?url=${encodeURIComponent(rssUrl)}`; // Bypass CORS Instead of corsproxy.io, you can try a different public CORS proxy like: 
-            const proxyUrl = `https://api.codetabs.com/v1/proxy?quest=${encodeURIComponent(rssUrl)}`;
-            
-            
-            fetch(proxyUrl)
-                .then(response => response.text())
-                .then(str => new window.DOMParser().parseFromString(str, "text/xml"))
-                .then(data => {
-                    const entries = data.querySelectorAll("entry");
-                    const videoContainer = document.getElementById("video-container");
-                    videoContainer.innerHTML = ""; // Clear loading text
-
-                    // Loop through the newest 5 videos
-                    for (let i = 0; i < Math.min(entries.length, 10); i++) {
-                        const videoId = entries[i].querySelector("yt\\:videoId, videoId").textContent;
-
-                        // Create an iframe to embed the video
-                        const iframe = document.createElement("iframe");
-                        iframe.src = `https://www.youtube.com/embed/${videoId}`;
-                        iframe.allowFullscreen = true;
-                        iframe.style.margin = "30px auto 20px";  // Add your desired margins
-                        iframe.style.display = "block";          // Needed for "auto" horizontal centering
 
 
-                        videoContainer.appendChild(iframe);
-                    }
-                })
-                .catch(error => {
-                    console.error("Error fetching YouTube RSS feed:", error);
-                    document.getElementById("video-container").innerHTML = "Failed to load videos.";
-                });
-        });
-    </script>
-<!-- Count the number of articles script -->
+<!-- Count the number of articles script -->  
 <script>
     document.addEventListener('DOMContentLoaded', function () {
-      const count = document.querySelectorAll('.article-item').length;
-      const counterElement = document.getElementById('article-counter');
-      counterElement.textContent = `📰 Total number of articles on this page: ${count}`;
+        const count = document.querySelectorAll('.article-item').length;
+
+        document.querySelectorAll('#article-counter').forEach(function (counterElement) {
+            counterElement.textContent =
+                `📰 Total number of articles on this page: ${count}`;
+        });
     });
-  </script>
+</script>  
 </body>
 </html>
