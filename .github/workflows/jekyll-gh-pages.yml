@@ -62,7 +62,45 @@ jobs:
         with:
           source: ./
           destination: ./_site
-              
+
+      # Inject Google Tag Manager into all generated HTML pages
+      - name: Inject Google Tag Manager
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+
+          analytics = """
+          <!-- Google Tag Manager -->
+          <script>
+            (function(w,d,s,l,i){w[l]=w[l]||[];
+            w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+            var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+            j.async=true;
+            j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+            f.parentNode.insertBefore(j,f);
+            })(window,document,'script','dataLayer','GTM-K4XLHJWN');
+          </script>
+          <!-- End Google Tag Manager -->
+          """
+
+          for file in Path("_site").rglob("*.html"):
+              content = file.read_text(encoding="utf-8")
+
+              if "<!-- Google Tag Manager -->" in content:
+                  continue
+
+              if "</head>" in content:
+                  content = content.replace(
+                      "</head>",
+                      analytics + "\n</head>",
+                      1
+                  )
+                  file.write_text(content, encoding="utf-8")
+                  print(f"GTM added: {file}")
+
+          PY
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
 
