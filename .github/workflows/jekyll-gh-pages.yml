@@ -66,6 +66,9 @@ jobs:
       # Inject Google Tag Manager into all generated HTML pages
       - name: Inject Google Tag Manager
         run: |
+          sudo chown -R "$(id -u):$(id -g)" _site
+          chmod -R u+w _site
+          
           python3 - <<'PY'
           from pathlib import Path
 
